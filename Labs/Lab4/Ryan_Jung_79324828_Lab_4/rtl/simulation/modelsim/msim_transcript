@@ -1,0 +1,174 @@
+# Reading C:/intelFPGA_lite/16.1/modelsim_ase/tcl/vsim/pref.tcl
+# do rc4_run_msim_rtl_systemverilog.do
+# if {[file exists rtl_work]} {
+# 	vdel -lib rtl_work -all
+# }
+# vlib rtl_work
+# vmap work rtl_work
+# Model Technology ModelSim - Intel FPGA Edition vmap 10.5b Lib Mapping Utility 2016.10 Oct  5 2016
+# vmap work rtl_work 
+# Copying C:/intelFPGA_lite/16.1/modelsim_ase/win32aloem/../modelsim.ini to modelsim.ini
+# Modifying modelsim.ini
+# 
+# vlog -sv -work work +incdir+C:/Quartus\ Projects/Labs/Lab4/Ryan_Jung_79324828_Lab_4/rtl {C:/Quartus Projects/Labs/Lab4/Ryan_Jung_79324828_Lab_4/rtl/sevensegmentdisplaydecoder.v}
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 00:43:20 on Jun 17,2025
+# vlog -reportprogress 300 -sv -work work "+incdir+C:/Quartus Projects/Labs/Lab4/Ryan_Jung_79324828_Lab_4/rtl" C:/Quartus Projects/Labs/Lab4/Ryan_Jung_79324828_Lab_4/rtl/sevensegmentdisplaydecoder.v 
+# -- Compiling module SevenSegmentDisplayDecoder
+# 
+# Top level modules:
+# 	SevenSegmentDisplayDecoder
+# End time: 00:43:20 on Jun 17,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# vlog -sv -work work +incdir+C:/Quartus\ Projects/Labs/Lab4/Ryan_Jung_79324828_Lab_4/rtl {C:/Quartus Projects/Labs/Lab4/Ryan_Jung_79324828_Lab_4/rtl/ksa.sv}
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 00:43:20 on Jun 17,2025
+# vlog -reportprogress 300 -sv -work work "+incdir+C:/Quartus Projects/Labs/Lab4/Ryan_Jung_79324828_Lab_4/rtl" C:/Quartus Projects/Labs/Lab4/Ryan_Jung_79324828_Lab_4/rtl/ksa.sv 
+# -- Compiling module ksa
+# 
+# Top level modules:
+# 	ksa
+# End time: 00:43:20 on Jun 17,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# vlog -sv -work work +incdir+C:/Quartus\ Projects/Labs/Lab4/Ryan_Jung_79324828_Lab_4/rtl {C:/Quartus Projects/Labs/Lab4/Ryan_Jung_79324828_Lab_4/rtl/ksa_fsm.sv}
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 00:43:20 on Jun 17,2025
+# vlog -reportprogress 300 -sv -work work "+incdir+C:/Quartus Projects/Labs/Lab4/Ryan_Jung_79324828_Lab_4/rtl" C:/Quartus Projects/Labs/Lab4/Ryan_Jung_79324828_Lab_4/rtl/ksa_fsm.sv 
+# -- Compiling module ksa_fsm
+# 
+# Top level modules:
+# 	ksa_fsm
+# End time: 00:43:20 on Jun 17,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# vcom -93 -work work {C:/Quartus Projects/Labs/Lab4/Ryan_Jung_79324828_Lab_4/rtl/s_memory.vhd}
+# Model Technology ModelSim - Intel FPGA Edition vcom 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 00:43:20 on Jun 17,2025
+# vcom -reportprogress 300 -93 -work work C:/Quartus Projects/Labs/Lab4/Ryan_Jung_79324828_Lab_4/rtl/s_memory.vhd 
+# -- Loading package STANDARD
+# -- Loading package TEXTIO
+# -- Loading package std_logic_1164
+# -- Loading package altera_mf_components
+# -- Compiling entity s_memory
+# -- Compiling architecture SYN of s_memory
+# End time: 00:43:20 on Jun 17,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# vcom -93 -work work {C:/Quartus Projects/Labs/Lab4/Ryan_Jung_79324828_Lab_4/rtl/d_memory.vhd}
+# Model Technology ModelSim - Intel FPGA Edition vcom 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 00:43:20 on Jun 17,2025
+# vcom -reportprogress 300 -93 -work work C:/Quartus Projects/Labs/Lab4/Ryan_Jung_79324828_Lab_4/rtl/d_memory.vhd 
+# -- Loading package STANDARD
+# -- Loading package TEXTIO
+# -- Loading package std_logic_1164
+# -- Loading package altera_mf_components
+# -- Compiling entity d_memory
+# -- Compiling architecture SYN of d_memory
+# End time: 00:43:20 on Jun 17,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# vcom -93 -work work {C:/Quartus Projects/Labs/Lab4/Ryan_Jung_79324828_Lab_4/rtl/e_memory_task3_8.vhd}
+# Model Technology ModelSim - Intel FPGA Edition vcom 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 00:43:20 on Jun 17,2025
+# vcom -reportprogress 300 -93 -work work C:/Quartus Projects/Labs/Lab4/Ryan_Jung_79324828_Lab_4/rtl/e_memory_task3_8.vhd 
+# -- Loading package STANDARD
+# -- Loading package TEXTIO
+# -- Loading package std_logic_1164
+# -- Loading package altera_mf_components
+# -- Compiling entity e_memory_task3_8
+# -- Compiling architecture SYN of e_memory_task3_8
+# End time: 00:43:20 on Jun 17,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# 
+vlog -reportprogress 300 -work work {C:/Quartus Projects/Labs/Lab4/Ryan_Jung_79324828_Lab_4/rtl/tb_ksa_fsm.sv}
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 00:43:57 on Jun 17,2025
+# vlog -reportprogress 300 -work work C:/Quartus Projects/Labs/Lab4/Ryan_Jung_79324828_Lab_4/rtl/tb_ksa_fsm.sv 
+# -- Compiling module tb_ksa_fsm
+# ** Error (suppressible): (vlog-7061) C:/Quartus Projects/Labs/Lab4/Ryan_Jung_79324828_Lab_4/rtl/tb_ksa_fsm.sv(61): Variable 's_mem' driven in an always_ff block, may not be driven by any other process. See C:/Quartus Projects/Labs/Lab4/Ryan_Jung_79324828_Lab_4/rtl/tb_ksa_fsm.sv(52).
+# ** Error (suppressible): (vlog-7061) C:/Quartus Projects/Labs/Lab4/Ryan_Jung_79324828_Lab_4/rtl/tb_ksa_fsm.sv(85): Variable 's_q' driven in an always_ff block, may not be driven by any other process. See C:/Quartus Projects/Labs/Lab4/Ryan_Jung_79324828_Lab_4/rtl/tb_ksa_fsm.sv(49).
+# ** Error (suppressible): (vlog-7061) C:/Quartus Projects/Labs/Lab4/Ryan_Jung_79324828_Lab_4/rtl/tb_ksa_fsm.sv(86): Variable 'e_q' driven in an always_ff block, may not be driven by any other process. See C:/Quartus Projects/Labs/Lab4/Ryan_Jung_79324828_Lab_4/rtl/tb_ksa_fsm.sv(50).
+# End time: 00:43:57 on Jun 17,2025, Elapsed time: 0:00:00
+# Errors: 3, Warnings: 0
+vlog -reportprogress 300 -work work {C:/Quartus Projects/Labs/Lab4/Ryan_Jung_79324828_Lab_4/rtl/ksa_fsm.sv}
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 00:44:50 on Jun 17,2025
+# vlog -reportprogress 300 -work work C:/Quartus Projects/Labs/Lab4/Ryan_Jung_79324828_Lab_4/rtl/ksa_fsm.sv 
+# -- Compiling module ksa_fsm
+# 
+# Top level modules:
+# 	ksa_fsm
+# End time: 00:44:50 on Jun 17,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+vlog -reportprogress 300 -work work {C:/Quartus Projects/Labs/Lab4/Ryan_Jung_79324828_Lab_4/rtl/tb_ksa_fsm.sv}
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 00:44:50 on Jun 17,2025
+# vlog -reportprogress 300 -work work C:/Quartus Projects/Labs/Lab4/Ryan_Jung_79324828_Lab_4/rtl/tb_ksa_fsm.sv 
+# -- Compiling module tb_ksa_fsm
+# ** Error (suppressible): (vlog-7061) C:/Quartus Projects/Labs/Lab4/Ryan_Jung_79324828_Lab_4/rtl/tb_ksa_fsm.sv(61): Variable 's_mem' driven in an always_ff block, may not be driven by any other process. See C:/Quartus Projects/Labs/Lab4/Ryan_Jung_79324828_Lab_4/rtl/tb_ksa_fsm.sv(52).
+# ** Error (suppressible): (vlog-7061) C:/Quartus Projects/Labs/Lab4/Ryan_Jung_79324828_Lab_4/rtl/tb_ksa_fsm.sv(85): Variable 's_q' driven in an always_ff block, may not be driven by any other process. See C:/Quartus Projects/Labs/Lab4/Ryan_Jung_79324828_Lab_4/rtl/tb_ksa_fsm.sv(49).
+# ** Error (suppressible): (vlog-7061) C:/Quartus Projects/Labs/Lab4/Ryan_Jung_79324828_Lab_4/rtl/tb_ksa_fsm.sv(86): Variable 'e_q' driven in an always_ff block, may not be driven by any other process. See C:/Quartus Projects/Labs/Lab4/Ryan_Jung_79324828_Lab_4/rtl/tb_ksa_fsm.sv(50).
+# End time: 00:44:50 on Jun 17,2025, Elapsed time: 0:00:00
+# Errors: 3, Warnings: 0
+vlog -reportprogress 300 -work work {C:/Quartus Projects/Labs/Lab4/Ryan_Jung_79324828_Lab_4/rtl/ksa_fsm.sv}
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 00:45:38 on Jun 17,2025
+# vlog -reportprogress 300 -work work C:/Quartus Projects/Labs/Lab4/Ryan_Jung_79324828_Lab_4/rtl/ksa_fsm.sv 
+# -- Compiling module ksa_fsm
+# 
+# Top level modules:
+# 	ksa_fsm
+# End time: 00:45:38 on Jun 17,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+vlog -reportprogress 300 -work work {C:/Quartus Projects/Labs/Lab4/Ryan_Jung_79324828_Lab_4/rtl/tb_ksa_fsm.sv}
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 00:45:38 on Jun 17,2025
+# vlog -reportprogress 300 -work work C:/Quartus Projects/Labs/Lab4/Ryan_Jung_79324828_Lab_4/rtl/tb_ksa_fsm.sv 
+# -- Compiling module tb_ksa_fsm
+# ** Error (suppressible): (vlog-7033) C:/Quartus Projects/Labs/Lab4/Ryan_Jung_79324828_Lab_4/rtl/tb_ksa_fsm.sv(67): Variable 's_q' driven in a combinational block, may not be driven by any other process. See C:/Quartus Projects/Labs/Lab4/Ryan_Jung_79324828_Lab_4/rtl/tb_ksa_fsm.sv(49).
+# ** Error (suppressible): (vlog-7033) C:/Quartus Projects/Labs/Lab4/Ryan_Jung_79324828_Lab_4/rtl/tb_ksa_fsm.sv(68): Variable 'e_q' driven in a combinational block, may not be driven by any other process. See C:/Quartus Projects/Labs/Lab4/Ryan_Jung_79324828_Lab_4/rtl/tb_ksa_fsm.sv(50).
+# ** Error (suppressible): (vlog-7061) C:/Quartus Projects/Labs/Lab4/Ryan_Jung_79324828_Lab_4/rtl/tb_ksa_fsm.sv(71): Variable 's_mem' driven in an always_ff block, may not be driven by any other process. See C:/Quartus Projects/Labs/Lab4/Ryan_Jung_79324828_Lab_4/rtl/tb_ksa_fsm.sv(56).
+# End time: 00:45:38 on Jun 17,2025, Elapsed time: 0:00:00
+# Errors: 3, Warnings: 0
+vlog -reportprogress 300 -work work {C:/Quartus Projects/Labs/Lab4/Ryan_Jung_79324828_Lab_4/rtl/tb_ksa_fsm.sv}
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 00:46:14 on Jun 17,2025
+# vlog -reportprogress 300 -work work C:/Quartus Projects/Labs/Lab4/Ryan_Jung_79324828_Lab_4/rtl/tb_ksa_fsm.sv 
+# -- Compiling module tb_ksa_fsm
+# ** Error (suppressible): (vlog-7033) C:/Quartus Projects/Labs/Lab4/Ryan_Jung_79324828_Lab_4/rtl/tb_ksa_fsm.sv(67): Variable 's_q' driven in a combinational block, may not be driven by any other process. See C:/Quartus Projects/Labs/Lab4/Ryan_Jung_79324828_Lab_4/rtl/tb_ksa_fsm.sv(49).
+# ** Error (suppressible): (vlog-7033) C:/Quartus Projects/Labs/Lab4/Ryan_Jung_79324828_Lab_4/rtl/tb_ksa_fsm.sv(68): Variable 'e_q' driven in a combinational block, may not be driven by any other process. See C:/Quartus Projects/Labs/Lab4/Ryan_Jung_79324828_Lab_4/rtl/tb_ksa_fsm.sv(50).
+# ** Error (suppressible): (vlog-7061) C:/Quartus Projects/Labs/Lab4/Ryan_Jung_79324828_Lab_4/rtl/tb_ksa_fsm.sv(71): Variable 's_mem' driven in an always_ff block, may not be driven by any other process. See C:/Quartus Projects/Labs/Lab4/Ryan_Jung_79324828_Lab_4/rtl/tb_ksa_fsm.sv(56).
+# End time: 00:46:14 on Jun 17,2025, Elapsed time: 0:00:00
+# Errors: 3, Warnings: 0
+vlog -reportprogress 300 -work work {C:/Quartus Projects/Labs/Lab4/Ryan_Jung_79324828_Lab_4/rtl/tb_ksa_fsm.sv}
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 00:46:15 on Jun 17,2025
+# vlog -reportprogress 300 -work work C:/Quartus Projects/Labs/Lab4/Ryan_Jung_79324828_Lab_4/rtl/tb_ksa_fsm.sv 
+# -- Compiling module tb_ksa_fsm
+# ** Error (suppressible): (vlog-7033) C:/Quartus Projects/Labs/Lab4/Ryan_Jung_79324828_Lab_4/rtl/tb_ksa_fsm.sv(67): Variable 's_q' driven in a combinational block, may not be driven by any other process. See C:/Quartus Projects/Labs/Lab4/Ryan_Jung_79324828_Lab_4/rtl/tb_ksa_fsm.sv(49).
+# ** Error (suppressible): (vlog-7033) C:/Quartus Projects/Labs/Lab4/Ryan_Jung_79324828_Lab_4/rtl/tb_ksa_fsm.sv(68): Variable 'e_q' driven in a combinational block, may not be driven by any other process. See C:/Quartus Projects/Labs/Lab4/Ryan_Jung_79324828_Lab_4/rtl/tb_ksa_fsm.sv(50).
+# ** Error (suppressible): (vlog-7061) C:/Quartus Projects/Labs/Lab4/Ryan_Jung_79324828_Lab_4/rtl/tb_ksa_fsm.sv(71): Variable 's_mem' driven in an always_ff block, may not be driven by any other process. See C:/Quartus Projects/Labs/Lab4/Ryan_Jung_79324828_Lab_4/rtl/tb_ksa_fsm.sv(56).
+# End time: 00:46:15 on Jun 17,2025, Elapsed time: 0:00:00
+# Errors: 3, Warnings: 0
+vlog -reportprogress 300 -work work {C:/Quartus Projects/Labs/Lab4/Ryan_Jung_79324828_Lab_4/rtl/tb_ksa_fsm.sv}
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 00:46:49 on Jun 17,2025
+# vlog -reportprogress 300 -work work C:/Quartus Projects/Labs/Lab4/Ryan_Jung_79324828_Lab_4/rtl/tb_ksa_fsm.sv 
+# -- Compiling module tb_ksa_fsm
+# 
+# Top level modules:
+# 	tb_ksa_fsm
+# End time: 00:46:49 on Jun 17,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+vsim -gui -l msim_transcript work.tb_ksa_fsm
+# vsim -gui -l msim_transcript work.tb_ksa_fsm 
+# Start time: 00:47:03 on Jun 17,2025
+# Loading sv_std.std
+# Loading work.tb_ksa_fsm
+# Loading work.ksa_fsm
+add wave sim:/tb_ksa_fsm/dut/*
+run -all
+# Simulation complete.
+# ** Note: $stop    : C:/Quartus Projects/Labs/Lab4/Ryan_Jung_79324828_Lab_4/rtl/tb_ksa_fsm.sv(90)
+#    Time: 200050 ns  Iteration: 0  Instance: /tb_ksa_fsm
+# Break in Module tb_ksa_fsm at C:/Quartus Projects/Labs/Lab4/Ryan_Jung_79324828_Lab_4/rtl/tb_ksa_fsm.sv line 90
+write format wave -window .main_pane.wave.interior.cs.body.pw.wf {C:/Quartus Projects/Labs/Lab4/Ryan_Jung_79324828_Lab_4/sim/wave.do}
+# End time: 01:32:10 on Jun 17,2025, Elapsed time: 0:45:07
+# Errors: 0, Warnings: 0

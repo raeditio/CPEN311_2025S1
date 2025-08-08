@@ -1,0 +1,19 @@
+transcript on
+if {[file exists rtl_work]} {
+	vdel -lib rtl_work -all
+}
+vlib rtl_work
+vmap work rtl_work
+
+vlog -sv -work work +incdir+C:/Quartus\ Projects/Labs/Lab2/lab2_template_de1soc/template_de1soc {C:/Quartus Projects/Labs/Lab2/lab2_template_de1soc/template_de1soc/simple_ipod_solution.v}
+vlog -sv -work work +incdir+C:/Quartus\ Projects/Labs/Lab2/lab2_template_de1soc/template_de1soc {C:/Quartus Projects/Labs/Lab2/lab2_template_de1soc/template_de1soc/doublesync.v}
+vlog -sv -work work +incdir+C:/Quartus\ Projects/Labs/Lab2/lab2_template_de1soc/template_de1soc {C:/Quartus Projects/Labs/Lab2/lab2_template_de1soc/template_de1soc/kbd_ctrl.v}
+vlog -sv -work work +incdir+C:/Quartus\ Projects/Labs/Lab2/lab2_template_de1soc/template_de1soc {C:/Quartus Projects/Labs/Lab2/lab2_template_de1soc/template_de1soc/key2ascii.v}
+vlog -sv -work work +incdir+C:/Quartus\ Projects/Labs/Lab2/lab2_template_de1soc/template_de1soc {C:/Quartus Projects/Labs/Lab2/lab2_template_de1soc/template_de1soc/write_kbd_to_scope_lcd.v}
+vlog -sv -work work +incdir+C:/Quartus\ Projects/Labs/Lab2/lab2_template_de1soc/template_de1soc {C:/Quartus Projects/Labs/Lab2/lab2_template_de1soc/template_de1soc/generate_arbitrary_divided_clk32.v}
+vlog -sv -work work +incdir+C:/Quartus\ Projects/Labs/Lab2/lab2_template_de1soc/template_de1soc {C:/Quartus Projects/Labs/Lab2/lab2_template_de1soc/template_de1soc/lcd_scope_encapsulated_pacoblaze_wrapper.v}
+vlog -sv -work work +incdir+C:/Quartus\ Projects/Labs/Lab2/lab2_template_de1soc/template_de1soc {C:/Quartus Projects/Labs/Lab2/lab2_template_de1soc/template_de1soc/readflash.sv}
+vlog -sv -work work +incdir+C:/Quartus\ Projects/Labs/Lab2/lab2_template_de1soc/template_de1soc {C:/Quartus Projects/Labs/Lab2/lab2_template_de1soc/template_de1soc/flashaddresscounter.sv}
+vlog -sv -work work +incdir+C:/Quartus\ Projects/Labs/Lab2/lab2_template_de1soc/template_de1soc {C:/Quartus Projects/Labs/Lab2/lab2_template_de1soc/template_de1soc/flashreadstimulus.sv}
+vlog -sv -work work +incdir+C:/Quartus\ Projects/Labs/Lab2/lab2_template_de1soc/template_de1soc {C:/Quartus Projects/Labs/Lab2/lab2_template_de1soc/template_de1soc/frequencydivider44khz.sv}
+

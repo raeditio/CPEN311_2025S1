@@ -1,0 +1,436 @@
+m255
+K4
+z2
+13
+!s112 1.1
+!i10d 8192
+!i10e 25
+!i10f 100
+cModel Technology
+Z0 dC:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/simulation/modelsim
+vCursor
+Z1 DXx6 sv_std 3 std 0 22 AD7iAPLo6nTIKk<N0eo=D3
+Z2 !s110 1750737092
+!i10b 1
+!s100 ZXTeS?LLcZlSLagD_fK5c0
+I6;1ghJJY7oO6zaME<[5=D2
+Z3 VDg1SIo80bB@j0V0VzS_@n1
+!s105 Cursor_v_unit
+S1
+R0
+Z4 w1750642886
+8C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/Cursor.v
+FC:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/Cursor.v
+L0 1
+Z5 OV;L;10.5b;63
+r1
+!s85 0
+31
+Z6 !s108 1750737092.000000
+!s107 C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/Cursor.v|
+!s90 -reportprogress|300|-sv|-work|work|+incdir+C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl|C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/Cursor.v|
+!i113 1
+Z7 o-sv -work work
+Z8 !s92 -sv -work work +incdir+C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl
+Z9 tCvgOpt 0
+n@cursor
+vdoublesync_no_reset
+R1
+R2
+!i10b 1
+!s100 HWZJTb]65R]kHD_maC8H20
+II<AFZk<DVh0C:L?OnUMmm0
+R3
+!s105 doublesync_no_reset_v_unit
+S1
+R0
+R4
+8C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/doublesync_no_reset.v
+FC:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/doublesync_no_reset.v
+L0 1
+R5
+r1
+!s85 0
+31
+R6
+!s107 C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/doublesync_no_reset.v|
+!s90 -reportprogress|300|-sv|-work|work|+incdir+C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl|C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/doublesync_no_reset.v|
+!i113 1
+R7
+R8
+R9
+vFFXII_LB_Cursor
+R1
+R2
+!i10b 1
+!s100 n3YT0]NCU<bJ>DMTB^hjC3
+IcAY8A=I>LhNALNBf0X2661
+R3
+!s105 FFXII_LB_Cursor_v_unit
+S1
+R0
+R4
+8C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/FFXII_LB_Cursor.v
+FC:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/FFXII_LB_Cursor.v
+L0 1
+R5
+r1
+!s85 0
+31
+R6
+!s107 C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/FFXII_LB_Cursor.v|
+!s90 -reportprogress|300|-sv|-work|work|+incdir+C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl|C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/FFXII_LB_Cursor.v|
+!i113 1
+R7
+R8
+R9
+n@f@f@x@i@i_@l@b_@cursor
+vFFXII_LB_Cursor2
+R1
+R2
+!i10b 1
+!s100 f:4?M`N<UMf4nR2Yc3MI81
+IY=8T7:OB[5I=cBz<^4faM2
+R3
+!s105 FFXII_LB_Cursor2_v_unit
+S1
+R0
+R4
+8C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/FFXII_LB_Cursor2.v
+FC:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/FFXII_LB_Cursor2.v
+L0 1
+R5
+r1
+!s85 0
+31
+R6
+!s107 C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/FFXII_LB_Cursor2.v|
+!s90 -reportprogress|300|-sv|-work|work|+incdir+C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl|C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/FFXII_LB_Cursor2.v|
+!i113 1
+R7
+R8
+R9
+n@f@f@x@i@i_@l@b_@cursor2
+vGenerate_Arbitrary_Divided_Clk32
+R1
+R2
+!i10b 1
+!s100 3kAZWeG>XTgV4^HfXONd62
+IN1BJk;MjgLzHO06F:Holl1
+R3
+!s105 generate_arbitrary_divided_clk32_v_unit
+S1
+R0
+Z10 w1750642887
+8C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/generate_arbitrary_divided_clk32.v
+FC:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/generate_arbitrary_divided_clk32.v
+L0 2
+R5
+r1
+!s85 0
+31
+R6
+!s107 C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/generate_arbitrary_divided_clk32.v|
+!s90 -reportprogress|300|-sv|-work|work|+incdir+C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl|C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/generate_arbitrary_divided_clk32.v|
+!i113 1
+R7
+R8
+R9
+n@generate_@arbitrary_@divided_@clk32
+vhack_ltm_sincronization
+R1
+R2
+!i10b 1
+!s100 mYMDzM<ITdkX9]HM?DKj_0
+IYQeXn@gd>zi@Hb1WXYX=z2
+R3
+!s105 hack_ltm_sincronization_v_unit
+S1
+R0
+R10
+8C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/hack_ltm_sincronization.v
+FC:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/hack_ltm_sincronization.v
+Z11 L0 22
+R5
+r1
+!s85 0
+31
+R6
+!s107 C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/hack_ltm_sincronization.v|
+!s90 -reportprogress|300|-sv|-work|work|+incdir+C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl|C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/hack_ltm_sincronization.v|
+!i113 1
+R7
+R8
+R9
+vKeyboard_Controller
+R1
+R2
+!i10b 1
+!s100 32maH?HE>8_^M1=lFUGU<2
+I`7d=_WT`mnnS2;hFE^BRm3
+R3
+!s105 Keyboard_Controller_v_unit
+S1
+R0
+R10
+8C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/Keyboard_Controller.v
+FC:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/Keyboard_Controller.v
+L0 9
+R5
+r1
+!s85 0
+31
+R6
+!s107 C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/Keyboard_Controller.v|
+!s90 -reportprogress|300|-sv|-work|work|+incdir+C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl|C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/Keyboard_Controller.v|
+!i113 1
+R7
+R8
+R9
+n@keyboard_@controller
+vlfsr_5bit
+R1
+Z12 !s110 1750737142
+!i10b 1
+!s100 TgZHIU89SZgIk0;EC:9jD0
+IGi`eNKi[9EA5HRG[NM<MD1
+R3
+!s105 lfsr_5bit_sv_unit
+S1
+R0
+w1750683207
+8C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/lfsr_5bit.sv
+FC:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/lfsr_5bit.sv
+L0 1
+R5
+r1
+!s85 0
+31
+Z13 !s108 1750737142.000000
+!s107 C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/lfsr_5bit.sv|
+!s90 -reportprogress|300|-work|work|C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/lfsr_5bit.sv|
+!i113 1
+Z14 o-work work
+R9
+vmodulation_unit
+R1
+R12
+!i10b 1
+!s100 3AJ]e:_LT<SmhK`cjN`IY2
+ImT2UNL^`UjamiW9WdefP^0
+R3
+!s105 modulation_unit_sv_unit
+S1
+R0
+w1750735244
+8C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/modulation_unit.sv
+FC:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/modulation_unit.sv
+L0 1
+R5
+r1
+!s85 0
+31
+R13
+!s107 C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/modulation_unit.sv|
+!s90 -reportprogress|300|-work|work|C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/modulation_unit.sv|
+!i113 1
+R14
+R9
+vplot_graph
+R1
+R2
+!i10b 1
+!s100 zmbfW4ih]_CZLEeFVbXQI1
+ITWoIINZ?>^G^jKdgbfPRJ3
+R3
+!s105 plot_graph_v_unit
+S1
+R0
+R10
+8C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/plot_graph.v
+FC:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/plot_graph.v
+R11
+R5
+r1
+!s85 0
+31
+R6
+!s107 C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/plot_graph.v|
+!s90 -reportprogress|300|-sv|-work|work|+incdir+C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl|C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/plot_graph.v|
+!i113 1
+R7
+R8
+R9
+vPS2_ScanCodeReader
+R1
+R2
+!i10b 1
+!s100 Z8AbZ6ZR8zoXGHE_?2BRK0
+IaGBUY:h:=K^XfJ;YWEU[N3
+R3
+!s105 PS2_ScanCodeReader_v_unit
+S1
+R0
+R10
+8C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/PS2_ScanCodeReader.v
+FC:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/PS2_ScanCodeReader.v
+L0 9
+R5
+r1
+!s85 0
+31
+R6
+!s107 C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/PS2_ScanCodeReader.v|
+!s90 -reportprogress|300|-sv|-work|work|+incdir+C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl|C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/PS2_ScanCodeReader.v|
+!i113 1
+R7
+R8
+R9
+n@p@s2_@scan@code@reader
+vScanCodeToEvent
+R1
+R2
+!i10b 1
+!s100 ]:KcAHmF20SR9KGacLJXP1
+Ig`bOYFDK9PZc0;7VaTi061
+R3
+!s105 ScanCodeToEvent_v_unit
+S1
+R0
+R10
+8C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/ScanCodeToEvent.v
+FC:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/ScanCodeToEvent.v
+L0 12
+R5
+r1
+!s85 0
+31
+R6
+!s107 C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/scan_events.h|C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/ScanCodeToEvent.v|
+!s90 -reportprogress|300|-sv|-work|work|+incdir+C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl|C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/ScanCodeToEvent.v|
+!i113 1
+R7
+R8
+R9
+n@scan@code@to@event
+vsdram1
+R1
+R2
+!i10b 1
+!s100 I3WZ?djNzLkKb9_S<:eRf1
+IZjH:Pc5JPNmI`W1]7IWgL3
+R3
+!s105 sdram1_v_unit
+S1
+R0
+R10
+8C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/sdram1.v
+FC:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/sdram1.v
+L0 39
+R5
+r1
+!s85 0
+31
+R6
+!s107 C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/sdram1.v|
+!s90 -reportprogress|300|-sv|-work|work|+incdir+C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl|C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/sdram1.v|
+!i113 1
+R7
+R8
+R9
+vsignal_unit
+R1
+Z15 !s110 1750737143
+!i10b 1
+!s100 PfQKM5kM^nmPojPonDFP@2
+IfP8hDh>O:;aYDIbf0LLi22
+R3
+!s105 signal_unit_sv_unit
+S1
+R0
+w1750735317
+8C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/signal_unit.sv
+FC:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/signal_unit.sv
+L0 1
+R5
+r1
+!s85 0
+31
+R13
+!s107 C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/signal_unit.sv|
+!s90 -reportprogress|300|-work|work|C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/signal_unit.sv|
+!i113 1
+R14
+R9
+vtb_lfsr
+R1
+R15
+!i10b 1
+!s100 I_em5XJ;`_K2ngoK=k=5h2
+IP?65`=BJX2LEn:W]@kNUU0
+R3
+!s105 tb_lfsr_sv_unit
+S1
+R0
+w1750737050
+8C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/tb_lfsr.sv
+FC:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/tb_lfsr.sv
+L0 3
+R5
+r1
+!s85 0
+31
+Z16 !s108 1750737143.000000
+!s107 C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/tb_lfsr.sv|
+!s90 -reportprogress|300|-work|work|C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/tb_lfsr.sv|
+!i113 1
+R14
+R9
+vtb_modulation
+R1
+R15
+!i10b 1
+!s100 N6=Rol63aL<6dQRg2KUHJ3
+IKF0N7J^kc<W7k:X5K5<n^2
+R3
+!s105 tb_modulation_sv_unit
+S1
+R0
+w1750737062
+8C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/tb_modulation.sv
+FC:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/tb_modulation.sv
+L0 3
+R5
+r1
+!s85 0
+31
+R16
+!s107 C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/tb_modulation.sv|
+!s90 -reportprogress|300|-work|work|C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/tb_modulation.sv|
+!i113 1
+R14
+R9
+vtb_signal_unit
+R1
+R15
+!i10b 1
+!s100 EBj@NhGABlF_>LHh1NHg:1
+I8<GKfNj?:fd764Yikz::f1
+R3
+!s105 tb_signal_unit_sv_unit
+S1
+R0
+w1750737073
+8C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/tb_signal_unit.sv
+FC:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/tb_signal_unit.sv
+L0 3
+R5
+r1
+!s85 0
+31
+R16
+!s107 C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/tb_signal_unit.sv|
+!s90 -reportprogress|300|-work|work|C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/tb_signal_unit.sv|
+!i113 1
+R14
+R9

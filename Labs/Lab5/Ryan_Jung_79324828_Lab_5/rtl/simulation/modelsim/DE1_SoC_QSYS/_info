@@ -1,0 +1,1218 @@
+m255
+K4
+z2
+13
+!s112 1.1
+!i10d 8192
+!i10e 25
+!i10f 100
+cModel Technology
+Z0 dC:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/simulation/modelsim
+valt_vipitc131_common_fifo
+Z1 DXx6 sv_std 3 std 0 22 AD7iAPLo6nTIKk<N0eo=D3
+Z2 !s110 1750737093
+!i10b 1
+!s100 HMP:7iQ[7AMT`]PDaTX9>0
+I[6nVV;@IEEY8bGNB;MCY?0
+Z3 VDg1SIo80bB@j0V0VzS_@n1
+!s105 alt_vipitc131_common_fifo_v_unit
+S1
+R0
+Z4 w1750732217
+8C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/DE1_SoC_QSYS/synthesis/submodules/alt_vipitc131_common_fifo.v
+FC:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/DE1_SoC_QSYS/synthesis/submodules/alt_vipitc131_common_fifo.v
+L0 1
+Z5 OV;L;10.5b;63
+r1
+!s85 0
+31
+Z6 !s108 1750737093.000000
+!s107 C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/DE1_SoC_QSYS/synthesis/submodules/alt_vipitc131_common_fifo.v|
+!s90 -reportprogress|300|-sv|-work|DE1_SoC_QSYS|+incdir+C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/DE1_SoC_QSYS/synthesis/submodules|C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/DE1_SoC_QSYS/synthesis/submodules/alt_vipitc131_common_fifo.v|
+!i113 1
+Z7 o-sv -work DE1_SoC_QSYS
+Z8 !s92 -sv -work DE1_SoC_QSYS +incdir+C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/DE1_SoC_QSYS/synthesis/submodules
+Z9 tCvgOpt 0
+valt_vipitc131_common_generic_count
+R1
+R2
+!i10b 1
+!s100 Z[kBdLFk>AWGKg:M2gnkm1
+IY]BO]U4;6BSiR0V2@nf7?2
+R3
+!s105 alt_vipitc131_common_generic_count_v_unit
+S1
+R0
+R4
+8C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/DE1_SoC_QSYS/synthesis/submodules/alt_vipitc131_common_generic_count.v
+FC:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/DE1_SoC_QSYS/synthesis/submodules/alt_vipitc131_common_generic_count.v
+L0 1
+R5
+r1
+!s85 0
+31
+R6
+!s107 C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/DE1_SoC_QSYS/synthesis/submodules/alt_vipitc131_common_generic_count.v|
+!s90 -reportprogress|300|-sv|-work|DE1_SoC_QSYS|+incdir+C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/DE1_SoC_QSYS/synthesis/submodules|C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/DE1_SoC_QSYS/synthesis/submodules/alt_vipitc131_common_generic_count.v|
+!i113 1
+R7
+R8
+R9
+valt_vipitc131_common_sync
+R1
+R2
+!i10b 1
+!s100 oADfh@JzMJlO`BG9n@Z`=3
+IeHjfTVB>mBMEJ6NHUJ5B<2
+R3
+!s105 alt_vipitc131_common_sync_v_unit
+S1
+R0
+R4
+8C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/DE1_SoC_QSYS/synthesis/submodules/alt_vipitc131_common_sync.v
+FC:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/DE1_SoC_QSYS/synthesis/submodules/alt_vipitc131_common_sync.v
+L0 1
+R5
+r1
+!s85 0
+31
+R6
+!s107 C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/DE1_SoC_QSYS/synthesis/submodules/alt_vipitc131_common_sync.v|
+!s90 -reportprogress|300|-sv|-work|DE1_SoC_QSYS|+incdir+C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/DE1_SoC_QSYS/synthesis/submodules|C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/DE1_SoC_QSYS/synthesis/submodules/alt_vipitc131_common_sync.v|
+!i113 1
+R7
+R8
+R9
+valt_vipitc131_common_trigger_sync
+R1
+R2
+!i10b 1
+!s100 0CbE0Q7Q05dU7B1o6^G861
+I<lB2ADlYijRd8e3m]AjMD1
+R3
+!s105 alt_vipitc131_common_trigger_sync_v_unit
+S1
+R0
+R4
+8C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/DE1_SoC_QSYS/synthesis/submodules/alt_vipitc131_common_trigger_sync.v
+FC:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/DE1_SoC_QSYS/synthesis/submodules/alt_vipitc131_common_trigger_sync.v
+L0 1
+R5
+r1
+!s85 0
+31
+R6
+!s107 C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/DE1_SoC_QSYS/synthesis/submodules/alt_vipitc131_common_trigger_sync.v|
+!s90 -reportprogress|300|-sv|-work|DE1_SoC_QSYS|+incdir+C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/DE1_SoC_QSYS/synthesis/submodules|C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/DE1_SoC_QSYS/synthesis/submodules/alt_vipitc131_common_trigger_sync.v|
+!i113 1
+R7
+R8
+R9
+valt_vipitc131_IS2Vid_calculate_mode
+R1
+R2
+!i10b 1
+!s100 0i;FQ@CLKAISfoSB8:XhS1
+I^iizNUOHBG=IgkWDTTaoR3
+R3
+!s105 alt_vipitc131_IS2Vid_calculate_mode_v_unit
+S1
+R0
+R4
+8C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/DE1_SoC_QSYS/synthesis/submodules/alt_vipitc131_IS2Vid_calculate_mode.v
+FC:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/DE1_SoC_QSYS/synthesis/submodules/alt_vipitc131_IS2Vid_calculate_mode.v
+L0 1
+R5
+r1
+!s85 0
+31
+R6
+!s107 C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/DE1_SoC_QSYS/synthesis/submodules/alt_vipitc131_IS2Vid_calculate_mode.v|
+!s90 -reportprogress|300|-sv|-work|DE1_SoC_QSYS|+incdir+C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/DE1_SoC_QSYS/synthesis/submodules|C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/DE1_SoC_QSYS/synthesis/submodules/alt_vipitc131_IS2Vid_calculate_mode.v|
+!i113 1
+R7
+R8
+R9
+nalt_vipitc131_@i@s2@vid_calculate_mode
+valt_vipitc131_IS2Vid_control
+R1
+R2
+!i10b 1
+!s100 GN:PD[12WD=mmKXhXzOWT3
+I^V^i3KnGe@[YazLLIS>Q[0
+R3
+!s105 alt_vipitc131_IS2Vid_control_v_unit
+S1
+R0
+R4
+8C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/DE1_SoC_QSYS/synthesis/submodules/alt_vipitc131_IS2Vid_control.v
+FC:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/DE1_SoC_QSYS/synthesis/submodules/alt_vipitc131_IS2Vid_control.v
+L0 1
+R5
+r1
+!s85 0
+31
+R6
+!s107 C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/DE1_SoC_QSYS/synthesis/submodules/alt_vipitc131_IS2Vid_control.v|
+!s90 -reportprogress|300|-sv|-work|DE1_SoC_QSYS|+incdir+C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/DE1_SoC_QSYS/synthesis/submodules|C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/DE1_SoC_QSYS/synthesis/submodules/alt_vipitc131_IS2Vid_control.v|
+!i113 1
+R7
+R8
+R9
+nalt_vipitc131_@i@s2@vid_control
+valt_vipitc131_IS2Vid_statemachine
+R1
+R2
+!i10b 1
+!s100 Na9PfeLacQoS0a9]_b^Im1
+ICObKz6[O^?GRegf;_3<WB0
+R3
+!s105 alt_vipitc131_IS2Vid_statemachine_v_unit
+S1
+R0
+R4
+8C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/DE1_SoC_QSYS/synthesis/submodules/alt_vipitc131_IS2Vid_statemachine.v
+FC:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/DE1_SoC_QSYS/synthesis/submodules/alt_vipitc131_IS2Vid_statemachine.v
+L0 1
+R5
+r1
+!s85 0
+31
+R6
+!s107 C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/DE1_SoC_QSYS/synthesis/submodules/alt_vipitc131_IS2Vid_statemachine.v|
+!s90 -reportprogress|300|-sv|-work|DE1_SoC_QSYS|+incdir+C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/DE1_SoC_QSYS/synthesis/submodules|C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/DE1_SoC_QSYS/synthesis/submodules/alt_vipitc131_IS2Vid_statemachine.v|
+!i113 1
+R7
+R8
+R9
+nalt_vipitc131_@i@s2@vid_statemachine
+valt_vipvfr131_common_avalon_mm_slave
+R1
+R2
+!i10b 1
+!s100 lD`G1gVPXf;ZoI@_=4ZR:0
+IAi3M_lkZ32=b;@lUeo5kC2
+R3
+!s105 alt_vipvfr131_common_avalon_mm_slave_v_unit
+S1
+R0
+Z10 w1750732219
+8C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/DE1_SoC_QSYS/synthesis/submodules/alt_vipvfr131_common_avalon_mm_slave.v
+FC:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/DE1_SoC_QSYS/synthesis/submodules/alt_vipvfr131_common_avalon_mm_slave.v
+L0 1
+R5
+r1
+!s85 0
+31
+R6
+!s107 C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/DE1_SoC_QSYS/synthesis/submodules/alt_vipvfr131_common_avalon_mm_slave.v|
+!s90 -reportprogress|300|-sv|-work|DE1_SoC_QSYS|+incdir+C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/DE1_SoC_QSYS/synthesis/submodules|C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/DE1_SoC_QSYS/synthesis/submodules/alt_vipvfr131_common_avalon_mm_slave.v|
+!i113 1
+R7
+R8
+R9
+valt_vipvfr131_common_stream_output
+R1
+R2
+!i10b 1
+!s100 W>1IT^lizeM;13`0;Z2OJ0
+Io5izG2a4QeQilZQT:YFTf3
+R3
+!s105 alt_vipvfr131_common_stream_output_v_unit
+S1
+R0
+R10
+8C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/DE1_SoC_QSYS/synthesis/submodules/alt_vipvfr131_common_stream_output.v
+FC:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/DE1_SoC_QSYS/synthesis/submodules/alt_vipvfr131_common_stream_output.v
+L0 1
+R5
+r1
+!s85 0
+31
+R6
+!s107 C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/DE1_SoC_QSYS/synthesis/submodules/alt_vipvfr131_common_stream_output.v|
+!s90 -reportprogress|300|-sv|-work|DE1_SoC_QSYS|+incdir+C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/DE1_SoC_QSYS/synthesis/submodules|C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/DE1_SoC_QSYS/synthesis/submodules/alt_vipvfr131_common_stream_output.v|
+!i113 1
+R7
+R8
+R9
+valt_vipvfr131_prc
+R1
+R2
+!i10b 1
+!s100 :[`e;Fg4gi@2N?XdWcl6=0
+Ia2Z1AZo_Oo<_0D_6amcI]2
+R3
+!s105 alt_vipvfr131_prc_v_unit
+S1
+R0
+R10
+8C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/DE1_SoC_QSYS/synthesis/submodules/alt_vipvfr131_prc.v
+FC:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/DE1_SoC_QSYS/synthesis/submodules/alt_vipvfr131_prc.v
+L0 2
+R5
+r1
+!s85 0
+31
+R6
+!s107 C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/DE1_SoC_QSYS/synthesis/submodules/alt_vipvfr131_prc.v|
+!s90 -reportprogress|300|-sv|-work|DE1_SoC_QSYS|+incdir+C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/DE1_SoC_QSYS/synthesis/submodules|C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/DE1_SoC_QSYS/synthesis/submodules/alt_vipvfr131_prc.v|
+!i113 1
+R7
+R8
+R9
+valt_vipvfr131_prc_core
+R1
+R2
+!i10b 1
+!s100 T<^Hkmb;@_4JlG`UiX=aW2
+IMm8c_VU0>f1ES2HmOKO8X3
+R3
+!s105 alt_vipvfr131_prc_core_v_unit
+S1
+R0
+R10
+8C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/DE1_SoC_QSYS/synthesis/submodules/alt_vipvfr131_prc_core.v
+FC:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/DE1_SoC_QSYS/synthesis/submodules/alt_vipvfr131_prc_core.v
+L0 3
+R5
+r1
+!s85 0
+31
+R6
+!s107 C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/DE1_SoC_QSYS/synthesis/submodules/alt_vipvfr131_prc_core.v|
+!s90 -reportprogress|300|-sv|-work|DE1_SoC_QSYS|+incdir+C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/DE1_SoC_QSYS/synthesis/submodules|C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/DE1_SoC_QSYS/synthesis/submodules/alt_vipvfr131_prc_core.v|
+!i113 1
+R7
+R8
+R9
+valt_vipvfr131_prc_read_master
+R1
+R2
+!i10b 1
+!s100 7G?S:@K_CMo80LGTBgSKP3
+INS8izI_A2i1]>jG6m5]_?0
+R3
+!s105 alt_vipvfr131_prc_read_master_v_unit
+S1
+R0
+R10
+8C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/DE1_SoC_QSYS/synthesis/submodules/alt_vipvfr131_prc_read_master.v
+FC:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/DE1_SoC_QSYS/synthesis/submodules/alt_vipvfr131_prc_read_master.v
+L0 1
+R5
+r1
+!s85 0
+31
+R6
+!s107 C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/DE1_SoC_QSYS/synthesis/submodules/alt_vipvfr131_prc_read_master.v|
+!s90 -reportprogress|300|-sv|-work|DE1_SoC_QSYS|+incdir+C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/DE1_SoC_QSYS/synthesis/submodules|C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/DE1_SoC_QSYS/synthesis/submodules/alt_vipvfr131_prc_read_master.v|
+!i113 1
+R7
+R8
+R9
+valt_vipvfr131_vfr
+R1
+R2
+!i10b 1
+!s100 ]YomoB8jQk95]Z=_9NV6o3
+I_KiZIe^_C<zO2HMQWdOcZ0
+R3
+!s105 alt_vipvfr131_vfr_v_unit
+S1
+R0
+R10
+8C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/DE1_SoC_QSYS/synthesis/submodules/alt_vipvfr131_vfr.v
+FC:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/DE1_SoC_QSYS/synthesis/submodules/alt_vipvfr131_vfr.v
+L0 1
+R5
+r1
+!s85 0
+31
+R6
+!s107 C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/DE1_SoC_QSYS/synthesis/submodules/alt_vipvfr131_vfr.v|
+!s90 -reportprogress|300|-sv|-work|DE1_SoC_QSYS|+incdir+C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/DE1_SoC_QSYS/synthesis/submodules|C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/DE1_SoC_QSYS/synthesis/submodules/alt_vipvfr131_vfr.v|
+!i113 1
+R7
+R8
+R9
+valt_vipvfr131_vfr_control_packet_encoder
+R1
+R2
+!i10b 1
+!s100 WVfEE@[Ql8[Zk5n];`ijA2
+I;kcQ5Qa4OJX19@55L?V>83
+R3
+!s105 alt_vipvfr131_vfr_control_packet_encoder_v_unit
+S1
+R0
+R10
+8C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/DE1_SoC_QSYS/synthesis/submodules/alt_vipvfr131_vfr_control_packet_encoder.v
+FC:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/DE1_SoC_QSYS/synthesis/submodules/alt_vipvfr131_vfr_control_packet_encoder.v
+L0 1
+R5
+r1
+!s85 0
+31
+R6
+!s107 C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/DE1_SoC_QSYS/synthesis/submodules/alt_vipvfr131_vfr_control_packet_encoder.v|
+!s90 -reportprogress|300|-sv|-work|DE1_SoC_QSYS|+incdir+C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/DE1_SoC_QSYS/synthesis/submodules|C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/DE1_SoC_QSYS/synthesis/submodules/alt_vipvfr131_vfr_control_packet_encoder.v|
+!i113 1
+R7
+R8
+R9
+valt_vipvfr131_vfr_controller
+R1
+R2
+!i10b 1
+!s100 Vm;C5:Yi1HaHLieUA9DeK3
+IcH7F4;<dI;5d5>72j4=Ml1
+R3
+!s105 alt_vipvfr131_vfr_controller_v_unit
+S1
+R0
+R10
+8C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/DE1_SoC_QSYS/synthesis/submodules/alt_vipvfr131_vfr_controller.v
+FC:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/DE1_SoC_QSYS/synthesis/submodules/alt_vipvfr131_vfr_controller.v
+L0 1
+R5
+r1
+!s85 0
+31
+R6
+!s107 C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/DE1_SoC_QSYS/synthesis/submodules/alt_vipvfr131_vfr_controller.v|
+!s90 -reportprogress|300|-sv|-work|DE1_SoC_QSYS|+incdir+C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/DE1_SoC_QSYS/synthesis/submodules|C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/DE1_SoC_QSYS/synthesis/submodules/alt_vipvfr131_vfr_controller.v|
+!i113 1
+R7
+R8
+R9
+valtera_reset_controller
+R1
+Z11 !s110 1750737092
+!i10b 1
+!s100 BY0`7TD<QPSCOO[`H0GM11
+I@N1]LZYQee0T]<]1h:4zF3
+R3
+!s105 altera_reset_controller_v_unit
+S1
+R0
+Z12 w1750732215
+8C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/DE1_SoC_QSYS/synthesis/submodules/altera_reset_controller.v
+FC:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/DE1_SoC_QSYS/synthesis/submodules/altera_reset_controller.v
+L0 42
+R5
+r1
+!s85 0
+31
+Z13 !s108 1750737092.000000
+!s107 C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/DE1_SoC_QSYS/synthesis/submodules/altera_reset_controller.v|
+!s90 -reportprogress|300|-sv|-work|DE1_SoC_QSYS|+incdir+C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/DE1_SoC_QSYS/synthesis/submodules|C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/DE1_SoC_QSYS/synthesis/submodules/altera_reset_controller.v|
+!i113 1
+R7
+R8
+R9
+valtera_reset_synchronizer
+R1
+R11
+!i10b 1
+!s100 jGF0G[N3WmCeE44bVz8Kc3
+IAJe5aobOMNIf[g6m_n`eB3
+R3
+!s105 altera_reset_synchronizer_v_unit
+S1
+R0
+R12
+8C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/DE1_SoC_QSYS/synthesis/submodules/altera_reset_synchronizer.v
+FC:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/DE1_SoC_QSYS/synthesis/submodules/altera_reset_synchronizer.v
+L0 24
+R5
+r1
+!s85 0
+31
+R13
+!s107 C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/DE1_SoC_QSYS/synthesis/submodules/altera_reset_synchronizer.v|
+!s90 -reportprogress|300|-sv|-work|DE1_SoC_QSYS|+incdir+C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/DE1_SoC_QSYS/synthesis/submodules|C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/DE1_SoC_QSYS/synthesis/submodules/altera_reset_synchronizer.v|
+!i113 1
+R7
+R8
+R9
+vDE1_SoC_QSYS
+R1
+R11
+!i10b 1
+!s100 0z3aI^c;e[XRjIB@6RhaM1
+IV]Pf^3Fl?>`D:9;NPGRU43
+R3
+!s105 DE1_SoC_QSYS_v_unit
+S1
+R0
+Z14 w1750732187
+8C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/DE1_SoC_QSYS/synthesis/DE1_SoC_QSYS.v
+FC:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/DE1_SoC_QSYS/synthesis/DE1_SoC_QSYS.v
+L0 6
+R5
+r1
+!s85 0
+31
+R13
+!s107 C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/DE1_SoC_QSYS/synthesis/DE1_SoC_QSYS.v|
+!s90 -reportprogress|300|-sv|-work|DE1_SoC_QSYS|+incdir+C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/DE1_SoC_QSYS/synthesis|C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/DE1_SoC_QSYS/synthesis/DE1_SoC_QSYS.v|
+!i113 1
+R7
+!s92 -sv -work DE1_SoC_QSYS +incdir+C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/DE1_SoC_QSYS/synthesis
+R9
+n@d@e1_@so@c_@q@s@y@s
+vDE1_SoC_QSYS_audio
+R1
+Z15 !s110 1750737094
+!i10b 1
+!s100 z4?T<8QaNbF;H1Z[kSca[2
+IJA>LQ03EzF?djC3W>9cm13
+R3
+!s105 DE1_SoC_QSYS_audio_v_unit
+S1
+R0
+R14
+8C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/DE1_SoC_QSYS/synthesis/submodules/DE1_SoC_QSYS_audio.v
+FC:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/DE1_SoC_QSYS/synthesis/submodules/DE1_SoC_QSYS_audio.v
+L0 6
+R5
+r1
+!s85 0
+31
+Z16 !s108 1750737094.000000
+!s107 C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/DE1_SoC_QSYS/synthesis/submodules/DE1_SoC_QSYS_audio.v|
+!s90 -reportprogress|300|-sv|-work|DE1_SoC_QSYS|+incdir+C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/DE1_SoC_QSYS/synthesis/submodules|C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/DE1_SoC_QSYS/synthesis/submodules/DE1_SoC_QSYS_audio.v|
+!i113 1
+R7
+R8
+R9
+n@d@e1_@so@c_@q@s@y@s_audio
+vDE1_SoC_QSYS_audio_DATA_FREGEN
+R1
+!s110 1750737095
+!i10b 1
+!s100 Q0UW[VCHihKCiAR`FZL:G1
+IcVbW8Q@nWYl7H91G<7MO]1
+R3
+!s105 DE1_SoC_QSYS_audio_DATA_FREGEN_v_unit
+S1
+R0
+R12
+8C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/DE1_SoC_QSYS/synthesis/submodules/DE1_SoC_QSYS_audio_DATA_FREGEN.v
+FC:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/DE1_SoC_QSYS/synthesis/submodules/DE1_SoC_QSYS_audio_DATA_FREGEN.v
+Z17 L0 21
+R5
+r1
+!s85 0
+31
+R16
+!s107 C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/DE1_SoC_QSYS/synthesis/submodules/DE1_SoC_QSYS_audio_DATA_FREGEN.v|
+!s90 -reportprogress|300|-sv|-work|DE1_SoC_QSYS|+incdir+C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/DE1_SoC_QSYS/synthesis/submodules|C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/DE1_SoC_QSYS/synthesis/submodules/DE1_SoC_QSYS_audio_DATA_FREGEN.v|
+!i113 1
+R7
+R8
+R9
+n@d@e1_@so@c_@q@s@y@s_audio_@d@a@t@a_@f@r@e@g@e@n
+vDE1_SoC_QSYS_audio_EMPTY
+R1
+R15
+!i10b 1
+!s100 >]6FeY0cBPF:0n25B^Hk;2
+I^_kLaY20=PQINo1TM299l0
+R3
+!s105 DE1_SoC_QSYS_audio_EMPTY_v_unit
+S1
+R0
+R12
+8C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/DE1_SoC_QSYS/synthesis/submodules/DE1_SoC_QSYS_audio_EMPTY.v
+FC:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/DE1_SoC_QSYS/synthesis/submodules/DE1_SoC_QSYS_audio_EMPTY.v
+R17
+R5
+r1
+!s85 0
+31
+R16
+!s107 C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/DE1_SoC_QSYS/synthesis/submodules/DE1_SoC_QSYS_audio_EMPTY.v|
+!s90 -reportprogress|300|-sv|-work|DE1_SoC_QSYS|+incdir+C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/DE1_SoC_QSYS/synthesis/submodules|C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/DE1_SoC_QSYS/synthesis/submodules/DE1_SoC_QSYS_audio_EMPTY.v|
+!i113 1
+R7
+R8
+R9
+n@d@e1_@so@c_@q@s@y@s_audio_@e@m@p@t@y
+vDE1_SoC_QSYS_audio_fifo_used
+R1
+R15
+!i10b 1
+!s100 HO3^W3^ZhKOmbZ:f3lHbn1
+IYFmOaQdZhVOmXA3=ol_RO1
+R3
+!s105 DE1_SoC_QSYS_audio_fifo_used_v_unit
+S1
+R0
+R12
+8C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/DE1_SoC_QSYS/synthesis/submodules/DE1_SoC_QSYS_audio_fifo_used.v
+FC:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/DE1_SoC_QSYS/synthesis/submodules/DE1_SoC_QSYS_audio_fifo_used.v
+R17
+R5
+r1
+!s85 0
+31
+R16
+!s107 C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/DE1_SoC_QSYS/synthesis/submodules/DE1_SoC_QSYS_audio_fifo_used.v|
+!s90 -reportprogress|300|-sv|-work|DE1_SoC_QSYS|+incdir+C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/DE1_SoC_QSYS/synthesis/submodules|C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/DE1_SoC_QSYS/synthesis/submodules/DE1_SoC_QSYS_audio_fifo_used.v|
+!i113 1
+R7
+R8
+R9
+n@d@e1_@so@c_@q@s@y@s_audio_fifo_used
+vDE1_SoC_QSYS_audio_OUT_PAUSE
+R1
+R15
+!i10b 1
+!s100 o6:ReZ6aCgMPc21MINUSg0
+IY>W8MliW;JW0Pg9IH489@0
+R3
+!s105 DE1_SoC_QSYS_audio_OUT_PAUSE_v_unit
+S1
+R0
+R12
+8C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/DE1_SoC_QSYS/synthesis/submodules/DE1_SoC_QSYS_audio_OUT_PAUSE.v
+FC:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/DE1_SoC_QSYS/synthesis/submodules/DE1_SoC_QSYS_audio_OUT_PAUSE.v
+R17
+R5
+r1
+!s85 0
+31
+R16
+!s107 C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/DE1_SoC_QSYS/synthesis/submodules/DE1_SoC_QSYS_audio_OUT_PAUSE.v|
+!s90 -reportprogress|300|-sv|-work|DE1_SoC_QSYS|+incdir+C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/DE1_SoC_QSYS/synthesis/submodules|C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/DE1_SoC_QSYS/synthesis/submodules/DE1_SoC_QSYS_audio_OUT_PAUSE.v|
+!i113 1
+R7
+R8
+R9
+n@d@e1_@so@c_@q@s@y@s_audio_@o@u@t_@p@a@u@s@e
+vDE1_SoC_QSYS_audio_sel
+R1
+R15
+!i10b 1
+!s100 O9f_VfKMnUfZ222ak<ol21
+Ih[Fj4UWVYf`^UOgJ[2;W`1
+R3
+!s105 DE1_SoC_QSYS_audio_sel_v_unit
+S1
+R0
+R14
+8C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/DE1_SoC_QSYS/synthesis/submodules/DE1_SoC_QSYS_audio_sel.v
+FC:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/DE1_SoC_QSYS/synthesis/submodules/DE1_SoC_QSYS_audio_sel.v
+R17
+R5
+r1
+!s85 0
+31
+R16
+!s107 C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/DE1_SoC_QSYS/synthesis/submodules/DE1_SoC_QSYS_audio_sel.v|
+!s90 -reportprogress|300|-sv|-work|DE1_SoC_QSYS|+incdir+C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/DE1_SoC_QSYS/synthesis/submodules|C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/DE1_SoC_QSYS/synthesis/submodules/DE1_SoC_QSYS_audio_sel.v|
+!i113 1
+R7
+R8
+R9
+n@d@e1_@so@c_@q@s@y@s_audio_sel
+vDE1_SoC_QSYS_dds_increment
+R1
+R15
+!i10b 1
+!s100 @]2_3O5=25zR>O9i329KE2
+Imn?k]_l9RSj`BoPI[RmfN1
+R3
+!s105 DE1_SoC_QSYS_dds_increment_v_unit
+S1
+R0
+Z18 w1750732191
+8C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/DE1_SoC_QSYS/synthesis/submodules/DE1_SoC_QSYS_dds_increment.v
+FC:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/DE1_SoC_QSYS/synthesis/submodules/DE1_SoC_QSYS_dds_increment.v
+R17
+R5
+r1
+!s85 0
+31
+R16
+!s107 C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/DE1_SoC_QSYS/synthesis/submodules/DE1_SoC_QSYS_dds_increment.v|
+!s90 -reportprogress|300|-sv|-work|DE1_SoC_QSYS|+incdir+C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/DE1_SoC_QSYS/synthesis/submodules|C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/DE1_SoC_QSYS/synthesis/submodules/DE1_SoC_QSYS_dds_increment.v|
+!i113 1
+R7
+R8
+R9
+n@d@e1_@so@c_@q@s@y@s_dds_increment
+vDE1_SoC_QSYS_jtag_uart
+R1
+R15
+!i10b 1
+!s100 SF;PDB0KOf`Z1aPX8EHgK3
+Ikkc@[][4C]T4n[HldjOWc0
+R3
+Z19 !s105 DE1_SoC_QSYS_jtag_uart_v_unit
+S1
+R0
+R18
+Z20 8C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/DE1_SoC_QSYS/synthesis/submodules/DE1_SoC_QSYS_jtag_uart.v
+Z21 FC:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/DE1_SoC_QSYS/synthesis/submodules/DE1_SoC_QSYS_jtag_uart.v
+L0 331
+R5
+r1
+!s85 0
+31
+R16
+Z22 !s107 C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/DE1_SoC_QSYS/synthesis/submodules/DE1_SoC_QSYS_jtag_uart.v|
+Z23 !s90 -reportprogress|300|-sv|-work|DE1_SoC_QSYS|+incdir+C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/DE1_SoC_QSYS/synthesis/submodules|C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/DE1_SoC_QSYS/synthesis/submodules/DE1_SoC_QSYS_jtag_uart.v|
+!i113 1
+R7
+R8
+R9
+n@d@e1_@so@c_@q@s@y@s_jtag_uart
+vDE1_SoC_QSYS_jtag_uart_scfifo_r
+R1
+R15
+!i10b 1
+!s100 O77XAM32FCHHIYG3OQFOR3
+IP_QkQ@hiIChQA=c`Fe0=n3
+R3
+R19
+S1
+R0
+R18
+R20
+R21
+L0 243
+R5
+r1
+!s85 0
+31
+R16
+R22
+R23
+!i113 1
+R7
+R8
+R9
+n@d@e1_@so@c_@q@s@y@s_jtag_uart_scfifo_r
+vDE1_SoC_QSYS_jtag_uart_scfifo_w
+R1
+R15
+!i10b 1
+!s100 DozSj:Bl?GnT2M9E@US?80
+I[3L`TDVPAA5mZIEKJclU^1
+R3
+R19
+S1
+R0
+R18
+R20
+R21
+L0 78
+R5
+r1
+!s85 0
+31
+R16
+R22
+R23
+!i113 1
+R7
+R8
+R9
+n@d@e1_@so@c_@q@s@y@s_jtag_uart_scfifo_w
+vDE1_SoC_QSYS_jtag_uart_sim_scfifo_r
+R1
+R15
+!i10b 1
+!s100 oFVmMF3M4]3B24ebR4QY^2
+IkRDla3gDeLCJh?>J:E4LQ0
+R3
+R19
+S1
+R0
+R18
+R20
+R21
+L0 164
+R5
+r1
+!s85 0
+31
+R16
+R22
+R23
+!i113 1
+R7
+R8
+R9
+n@d@e1_@so@c_@q@s@y@s_jtag_uart_sim_scfifo_r
+vDE1_SoC_QSYS_jtag_uart_sim_scfifo_w
+R1
+R15
+!i10b 1
+!s100 LW1a9K=>;ck[S<4kDLaS?1
+IN_UlXO?Q^>o8d9]IW[jFB3
+R3
+R19
+S1
+R0
+R18
+R20
+R21
+R17
+R5
+r1
+!s85 0
+31
+R16
+R22
+R23
+!i113 1
+R7
+R8
+R9
+n@d@e1_@so@c_@q@s@y@s_jtag_uart_sim_scfifo_w
+vDE1_SoC_QSYS_key
+R1
+R15
+!i10b 1
+!s100 ]d:V8AgVLD=;6akMNiNjV3
+IH_B1_O=FM4AUzMaM4SRY?0
+R3
+!s105 DE1_SoC_QSYS_key_v_unit
+S1
+R0
+R18
+8C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/DE1_SoC_QSYS/synthesis/submodules/DE1_SoC_QSYS_key.v
+FC:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/DE1_SoC_QSYS/synthesis/submodules/DE1_SoC_QSYS_key.v
+R17
+R5
+r1
+!s85 0
+31
+R16
+!s107 C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/DE1_SoC_QSYS/synthesis/submodules/DE1_SoC_QSYS_key.v|
+!s90 -reportprogress|300|-sv|-work|DE1_SoC_QSYS|+incdir+C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/DE1_SoC_QSYS/synthesis/submodules|C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/DE1_SoC_QSYS/synthesis/submodules/DE1_SoC_QSYS_key.v|
+!i113 1
+R7
+R8
+R9
+n@d@e1_@so@c_@q@s@y@s_key
+vDE1_SoC_QSYS_keyboard_keys
+R1
+R15
+!i10b 1
+!s100 a1zZJo=]RRdjEGRlBODVT3
+IclZE<EHTJQ3dJ]CoJ=6j;2
+R3
+!s105 DE1_SoC_QSYS_keyboard_keys_v_unit
+S1
+R0
+Z24 w1750732192
+8C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/DE1_SoC_QSYS/synthesis/submodules/DE1_SoC_QSYS_keyboard_keys.v
+FC:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/DE1_SoC_QSYS/synthesis/submodules/DE1_SoC_QSYS_keyboard_keys.v
+R17
+R5
+r1
+!s85 0
+31
+R16
+!s107 C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/DE1_SoC_QSYS/synthesis/submodules/DE1_SoC_QSYS_keyboard_keys.v|
+!s90 -reportprogress|300|-sv|-work|DE1_SoC_QSYS|+incdir+C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/DE1_SoC_QSYS/synthesis/submodules|C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/DE1_SoC_QSYS/synthesis/submodules/DE1_SoC_QSYS_keyboard_keys.v|
+!i113 1
+R7
+R8
+R9
+n@d@e1_@so@c_@q@s@y@s_keyboard_keys
+vDE1_SoC_QSYS_lfsr_clk_interrupt_gen
+R1
+R15
+!i10b 1
+!s100 Y8<gMH:E>LIe?^1TVRXD;2
+IVVWKa[XEmQM8Wl`j^z8kF2
+R3
+!s105 DE1_SoC_QSYS_lfsr_clk_interrupt_gen_v_unit
+S1
+R0
+R24
+8C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/DE1_SoC_QSYS/synthesis/submodules/DE1_SoC_QSYS_lfsr_clk_interrupt_gen.v
+FC:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/DE1_SoC_QSYS/synthesis/submodules/DE1_SoC_QSYS_lfsr_clk_interrupt_gen.v
+R17
+R5
+r1
+!s85 0
+31
+R16
+!s107 C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/DE1_SoC_QSYS/synthesis/submodules/DE1_SoC_QSYS_lfsr_clk_interrupt_gen.v|
+!s90 -reportprogress|300|-sv|-work|DE1_SoC_QSYS|+incdir+C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/DE1_SoC_QSYS/synthesis/submodules|C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/DE1_SoC_QSYS/synthesis/submodules/DE1_SoC_QSYS_lfsr_clk_interrupt_gen.v|
+!i113 1
+R7
+R8
+R9
+n@d@e1_@so@c_@q@s@y@s_lfsr_clk_interrupt_gen
+vDE1_SoC_QSYS_lfsr_val
+R1
+R15
+!i10b 1
+!s100 B;Xo4A^XEDXNbV9GiX]kQ0
+I<Q5]DU1SFh9fSS1>@0F5C3
+R3
+!s105 DE1_SoC_QSYS_lfsr_val_v_unit
+S1
+R0
+R24
+8C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/DE1_SoC_QSYS/synthesis/submodules/DE1_SoC_QSYS_lfsr_val.v
+FC:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/DE1_SoC_QSYS/synthesis/submodules/DE1_SoC_QSYS_lfsr_val.v
+R17
+R5
+r1
+!s85 0
+31
+R16
+!s107 C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/DE1_SoC_QSYS/synthesis/submodules/DE1_SoC_QSYS_lfsr_val.v|
+!s90 -reportprogress|300|-sv|-work|DE1_SoC_QSYS|+incdir+C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/DE1_SoC_QSYS/synthesis/submodules|C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/DE1_SoC_QSYS/synthesis/submodules/DE1_SoC_QSYS_lfsr_val.v|
+!i113 1
+R7
+R8
+R9
+n@d@e1_@so@c_@q@s@y@s_lfsr_val
+vDE1_SoC_QSYS_mm_interconnect_0
+R1
+R11
+!i10b 1
+!s100 Fom0TiYGk<XF^XMNja:>j3
+Ii@HIo1N<`N5WazzBQl48H1
+R3
+!s105 DE1_SoC_QSYS_mm_interconnect_0_v_unit
+S1
+R0
+R12
+8C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/DE1_SoC_QSYS/synthesis/submodules/DE1_SoC_QSYS_mm_interconnect_0.v
+FC:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/DE1_SoC_QSYS/synthesis/submodules/DE1_SoC_QSYS_mm_interconnect_0.v
+L0 9
+R5
+r1
+!s85 0
+31
+R13
+!s107 C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/DE1_SoC_QSYS/synthesis/submodules/DE1_SoC_QSYS_mm_interconnect_0.v|
+!s90 -reportprogress|300|-sv|-work|DE1_SoC_QSYS|+incdir+C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/DE1_SoC_QSYS/synthesis/submodules|C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/DE1_SoC_QSYS/synthesis/submodules/DE1_SoC_QSYS_mm_interconnect_0.v|
+!i113 1
+R7
+R8
+R9
+n@d@e1_@so@c_@q@s@y@s_mm_interconnect_0
+vDE1_SoC_QSYS_mm_interconnect_0_avalon_st_adapter
+R1
+R11
+!i10b 1
+!s100 e;E@A@;BdUGkaCYDlm:ZS2
+I<ilfnFMJTObEhf:[KjXaH2
+R3
+!s105 DE1_SoC_QSYS_mm_interconnect_0_avalon_st_adapter_v_unit
+S1
+R0
+R10
+8C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/DE1_SoC_QSYS/synthesis/submodules/DE1_SoC_QSYS_mm_interconnect_0_avalon_st_adapter.v
+FC:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/DE1_SoC_QSYS/synthesis/submodules/DE1_SoC_QSYS_mm_interconnect_0_avalon_st_adapter.v
+L0 9
+R5
+r1
+!s85 0
+31
+R13
+!s107 C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/DE1_SoC_QSYS/synthesis/submodules/DE1_SoC_QSYS_mm_interconnect_0_avalon_st_adapter.v|
+!s90 -reportprogress|300|-sv|-work|DE1_SoC_QSYS|+incdir+C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/DE1_SoC_QSYS/synthesis/submodules|C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/DE1_SoC_QSYS/synthesis/submodules/DE1_SoC_QSYS_mm_interconnect_0_avalon_st_adapter.v|
+!i113 1
+R7
+R8
+R9
+n@d@e1_@so@c_@q@s@y@s_mm_interconnect_0_avalon_st_adapter
+vDE1_SoC_QSYS_mm_interconnect_0_avalon_st_adapter_010
+R1
+R11
+!i10b 1
+!s100 @7j8?IbPgO=WAkfU7IB;E2
+In0_<;l2WWTPM1WH[TQkMC2
+R3
+!s105 DE1_SoC_QSYS_mm_interconnect_0_avalon_st_adapter_010_v_unit
+S1
+R0
+w1750732220
+8C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/DE1_SoC_QSYS/synthesis/submodules/DE1_SoC_QSYS_mm_interconnect_0_avalon_st_adapter_010.v
+FC:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/DE1_SoC_QSYS/synthesis/submodules/DE1_SoC_QSYS_mm_interconnect_0_avalon_st_adapter_010.v
+L0 9
+R5
+r1
+!s85 0
+31
+R13
+!s107 C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/DE1_SoC_QSYS/synthesis/submodules/DE1_SoC_QSYS_mm_interconnect_0_avalon_st_adapter_010.v|
+!s90 -reportprogress|300|-sv|-work|DE1_SoC_QSYS|+incdir+C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/DE1_SoC_QSYS/synthesis/submodules|C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/DE1_SoC_QSYS/synthesis/submodules/DE1_SoC_QSYS_mm_interconnect_0_avalon_st_adapter_010.v|
+!i113 1
+R7
+R8
+R9
+n@d@e1_@so@c_@q@s@y@s_mm_interconnect_0_avalon_st_adapter_010
+vDE1_SoC_QSYS_modulation_selector
+R1
+R15
+!i10b 1
+!s100 k4>YaA]X7n]cO]6TkWBWS3
+IBdCbjMlIf:m3NkFiH>ihX1
+R3
+!s105 DE1_SoC_QSYS_modulation_selector_v_unit
+S1
+R0
+R24
+8C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/DE1_SoC_QSYS/synthesis/submodules/DE1_SoC_QSYS_modulation_selector.v
+FC:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/DE1_SoC_QSYS/synthesis/submodules/DE1_SoC_QSYS_modulation_selector.v
+R17
+R5
+r1
+!s85 0
+31
+R16
+!s107 C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/DE1_SoC_QSYS/synthesis/submodules/DE1_SoC_QSYS_modulation_selector.v|
+!s90 -reportprogress|300|-sv|-work|DE1_SoC_QSYS|+incdir+C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/DE1_SoC_QSYS/synthesis/submodules|C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/DE1_SoC_QSYS/synthesis/submodules/DE1_SoC_QSYS_modulation_selector.v|
+!i113 1
+R7
+R8
+R9
+n@d@e1_@so@c_@q@s@y@s_modulation_selector
+vDE1_SoC_QSYS_mouse_pos
+R1
+R15
+!i10b 1
+!s100 <NbC@5H7]oLj0V7LoHgd`0
+I;aU5<mP;m<J3:8o;@mX8G0
+R3
+!s105 DE1_SoC_QSYS_mouse_pos_v_unit
+S1
+R0
+R24
+8C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/DE1_SoC_QSYS/synthesis/submodules/DE1_SoC_QSYS_mouse_pos.v
+FC:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/DE1_SoC_QSYS/synthesis/submodules/DE1_SoC_QSYS_mouse_pos.v
+R17
+R5
+r1
+!s85 0
+31
+R16
+!s107 C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/DE1_SoC_QSYS/synthesis/submodules/DE1_SoC_QSYS_mouse_pos.v|
+!s90 -reportprogress|300|-sv|-work|DE1_SoC_QSYS|+incdir+C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/DE1_SoC_QSYS/synthesis/submodules|C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/DE1_SoC_QSYS/synthesis/submodules/DE1_SoC_QSYS_mouse_pos.v|
+!i113 1
+R7
+R8
+R9
+n@d@e1_@so@c_@q@s@y@s_mouse_pos
+vDE1_SoC_QSYS_pll
+R1
+R15
+!i10b 1
+!s100 lQSbfUgo:AYUmUh?cjVKY3
+IWbIU@[^M@??8`=JWzQdBg1
+R3
+!s105 DE1_SoC_QSYS_pll_v_unit
+S1
+R0
+R24
+8C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/DE1_SoC_QSYS/synthesis/submodules/DE1_SoC_QSYS_pll.v
+FC:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/DE1_SoC_QSYS/synthesis/submodules/DE1_SoC_QSYS_pll.v
+L0 2
+R5
+r1
+!s85 0
+31
+R16
+!s107 C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/DE1_SoC_QSYS/synthesis/submodules/DE1_SoC_QSYS_pll.v|
+!s90 -reportprogress|300|-sv|-work|DE1_SoC_QSYS|+incdir+C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/DE1_SoC_QSYS/synthesis/submodules|C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/DE1_SoC_QSYS/synthesis/submodules/DE1_SoC_QSYS_pll.v|
+!i113 1
+R7
+R8
+R9
+n@d@e1_@so@c_@q@s@y@s_pll
+vDE1_SoC_QSYS_sdram
+R1
+R15
+!i10b 1
+!s100 ^HG_fTZ24XDBVf1UE>k0D2
+I2`L;ATnLcGmH[8h1E][]10
+R3
+Z25 !s105 DE1_SoC_QSYS_sdram_v_unit
+S1
+R0
+R24
+Z26 8C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/DE1_SoC_QSYS/synthesis/submodules/DE1_SoC_QSYS_sdram.v
+Z27 FC:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/DE1_SoC_QSYS/synthesis/submodules/DE1_SoC_QSYS_sdram.v
+L0 159
+R5
+r1
+!s85 0
+31
+R16
+Z28 !s107 C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/DE1_SoC_QSYS/synthesis/submodules/DE1_SoC_QSYS_sdram.v|
+Z29 !s90 -reportprogress|300|-sv|-work|DE1_SoC_QSYS|+incdir+C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/DE1_SoC_QSYS/synthesis/submodules|C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/DE1_SoC_QSYS/synthesis/submodules/DE1_SoC_QSYS_sdram.v|
+!i113 1
+R7
+R8
+R9
+n@d@e1_@so@c_@q@s@y@s_sdram
+vDE1_SoC_QSYS_sdram_input_efifo_module
+R1
+R15
+!i10b 1
+!s100 oeILbLcGhM2H96=47XgOm0
+INzge4[=89nS@<3Y7azWW30
+R3
+R25
+S1
+R0
+R24
+R26
+R27
+R17
+R5
+r1
+!s85 0
+31
+R16
+R28
+R29
+!i113 1
+R7
+R8
+R9
+n@d@e1_@so@c_@q@s@y@s_sdram_input_efifo_module
+vDE1_SoC_QSYS_signal_selector
+R1
+R15
+!i10b 1
+!s100 0Oh[=Nk?IfXnmDjIHl7lH0
+I^fh7V6Y>GfkEKa]6GABVV2
+R3
+!s105 DE1_SoC_QSYS_signal_selector_v_unit
+S1
+R0
+R24
+8C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/DE1_SoC_QSYS/synthesis/submodules/DE1_SoC_QSYS_signal_selector.v
+FC:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/DE1_SoC_QSYS/synthesis/submodules/DE1_SoC_QSYS_signal_selector.v
+R17
+R5
+r1
+!s85 0
+31
+R16
+!s107 C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/DE1_SoC_QSYS/synthesis/submodules/DE1_SoC_QSYS_signal_selector.v|
+!s90 -reportprogress|300|-sv|-work|DE1_SoC_QSYS|+incdir+C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/DE1_SoC_QSYS/synthesis/submodules|C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/DE1_SoC_QSYS/synthesis/submodules/DE1_SoC_QSYS_signal_selector.v|
+!i113 1
+R7
+R8
+R9
+n@d@e1_@so@c_@q@s@y@s_signal_selector
+vDE1_SoC_QSYS_sysid_qsys
+R1
+R15
+!i10b 1
+!s100 `HS@ei`9U_OTiGDAQ9o[=0
+IF9Ld?<>iRIbS]KiYZT26D3
+R3
+!s105 DE1_SoC_QSYS_sysid_qsys_v_unit
+S1
+R0
+R24
+8C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/DE1_SoC_QSYS/synthesis/submodules/DE1_SoC_QSYS_sysid_qsys.v
+FC:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/DE1_SoC_QSYS/synthesis/submodules/DE1_SoC_QSYS_sysid_qsys.v
+L0 34
+R5
+r1
+!s85 0
+31
+R16
+!s107 C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/DE1_SoC_QSYS/synthesis/submodules/DE1_SoC_QSYS_sysid_qsys.v|
+!s90 -reportprogress|300|-sv|-work|DE1_SoC_QSYS|+incdir+C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/DE1_SoC_QSYS/synthesis/submodules|C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/DE1_SoC_QSYS/synthesis/submodules/DE1_SoC_QSYS_sysid_qsys.v|
+!i113 1
+R7
+R8
+R9
+n@d@e1_@so@c_@q@s@y@s_sysid_qsys
+vDE1_SoC_QSYS_timer
+R1
+R15
+!i10b 1
+!s100 c=]lLkFZY4Eh;BJK5hniH1
+I]41PjKGc4zUUaBk7Ti5:V3
+R3
+!s105 DE1_SoC_QSYS_timer_v_unit
+S1
+R0
+Z30 w1750732193
+8C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/DE1_SoC_QSYS/synthesis/submodules/DE1_SoC_QSYS_timer.v
+FC:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/DE1_SoC_QSYS/synthesis/submodules/DE1_SoC_QSYS_timer.v
+R17
+R5
+r1
+!s85 0
+31
+R6
+!s107 C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/DE1_SoC_QSYS/synthesis/submodules/DE1_SoC_QSYS_timer.v|
+!s90 -reportprogress|300|-sv|-work|DE1_SoC_QSYS|+incdir+C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/DE1_SoC_QSYS/synthesis/submodules|C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/DE1_SoC_QSYS/synthesis/submodules/DE1_SoC_QSYS_timer.v|
+!i113 1
+R7
+R8
+R9
+n@d@e1_@so@c_@q@s@y@s_timer
+vDE1_SoC_QSYS_vga
+R1
+R2
+!i10b 1
+!s100 @JRCW0J^ni^j:1RU1iGl22
+I1SFNhoMOzcmJNbmiEj4lP2
+R3
+!s105 DE1_SoC_QSYS_vga_v_unit
+S1
+R0
+R30
+8C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/DE1_SoC_QSYS/synthesis/submodules/DE1_SoC_QSYS_vga.v
+FC:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/DE1_SoC_QSYS/synthesis/submodules/DE1_SoC_QSYS_vga.v
+L0 6
+R5
+r1
+!s85 0
+31
+R6
+!s107 C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/DE1_SoC_QSYS/synthesis/submodules/DE1_SoC_QSYS_vga.v|
+!s90 -reportprogress|300|-sv|-work|DE1_SoC_QSYS|+incdir+C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/DE1_SoC_QSYS/synthesis/submodules|C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/DE1_SoC_QSYS/synthesis/submodules/DE1_SoC_QSYS_vga.v|
+!i113 1
+R7
+R8
+R9
+n@d@e1_@so@c_@q@s@y@s_vga
+vDE1_SoC_QSYS_vga_vga_clk
+R1
+R2
+!i10b 1
+!s100 XzeAH<@Id?4>f1`bGjm2=1
+I_SOV`n`@ZU@`aoNYGCgLn2
+R3
+!s105 DE1_SoC_QSYS_vga_vga_clk_v_unit
+S1
+R0
+R10
+8C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/DE1_SoC_QSYS/synthesis/submodules/DE1_SoC_QSYS_vga_vga_clk.v
+FC:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/DE1_SoC_QSYS/synthesis/submodules/DE1_SoC_QSYS_vga_vga_clk.v
+L0 2
+R5
+r1
+!s85 0
+31
+R6
+!s107 C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/DE1_SoC_QSYS/synthesis/submodules/DE1_SoC_QSYS_vga_vga_clk.v|
+!s90 -reportprogress|300|-sv|-work|DE1_SoC_QSYS|+incdir+C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/DE1_SoC_QSYS/synthesis/submodules|C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/DE1_SoC_QSYS/synthesis/submodules/DE1_SoC_QSYS_vga_vga_clk.v|
+!i113 1
+R7
+R8
+R9
+n@d@e1_@so@c_@q@s@y@s_vga_vga_clk

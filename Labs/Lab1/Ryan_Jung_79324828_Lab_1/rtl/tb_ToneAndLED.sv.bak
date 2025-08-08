@@ -1,0 +1,71 @@
+`timescale 1ns/1ps
+
+module tb_ToneAndLED;
+    reg clk;
+    reg [2:0] tone_sel;
+    wire squarewave;
+    reg [7:0] LED;
+
+    // DUT
+    ToneGenerator tone_inst (
+        .clk(clk),
+        .tone_sel(tone_sel),
+        .squarewave(squarewave)
+    );
+
+    reg [25:0] counter_1hz = 0;
+    reg clk_1hz = 0;
+    reg [2:0] led_pos = 0;
+    reg direction = 1;
+
+    assign LED = 8'b00000001 << led_pos;
+
+    // LED ping-pong logic
+    always @(posedge clk_1hz) begin
+        if (direction) begin
+            if (led_pos == 7) begin
+                direction <= 0;
+                led_pos <= led_pos - 1;
+            end else begin
+                led_pos <= led_pos + 1;
+            end
+        end else begin
+            if (led_pos == 0) begin
+                direction <= 1;
+                led_pos <= led_pos + 1;
+            end else begin
+                led_pos <= led_pos - 1;
+            end
+        end
+    end
+
+    // 1Hz divider (sped up for simulation)
+    always @(posedge clk) begin
+        if (counter_1hz >= 50000) begin
+            counter_1hz <= 0;
+            clk_1hz <= ~clk_1hz;
+        end else begin
+            counter_1hz <= counter_1hz + 1;
+        end
+    end
+
+    // 50 MHz clock generation (20 ns period)
+    always #10 clk = ~clk;
+
+    initial begin
+        clk = 0;
+        tone_sel = 3'b000;
+
+        $display("Starting simulation...");
+        $dumpfile("tone_led.vcd");
+        $dumpvars(0, tb_ToneAndLED);
+
+        #100000 tone_sel = 3'b001;
+        #100000 tone_sel = 3'b010;
+        #100000 tone_sel = 3'b011;
+
+        #1000000;
+        $finish;
+    end
+endmodule
+

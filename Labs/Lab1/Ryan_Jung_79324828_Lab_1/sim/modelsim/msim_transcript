@@ -1,0 +1,170 @@
+# Reading C:/intelFPGA_lite/16.1/modelsim_ase/tcl/vsim/pref.tcl
+# do Basic_Organ_Solution_run_msim_rtl_verilog.do
+# if {[file exists rtl_work]} {
+# 	vdel -lib rtl_work -all
+# }
+# vlib rtl_work
+# vmap work rtl_work
+# Model Technology ModelSim - Intel FPGA Edition vmap 10.5b Lib Mapping Utility 2016.10 Oct  5 2016
+# vmap work rtl_work 
+# Copying C:/intelFPGA_lite/16.1/modelsim_ase/win32aloem/../modelsim.ini to modelsim.ini
+# Modifying modelsim.ini
+# 
+# vlog -sv -work work +incdir+C:/Users/Ryan/Downloads/lab1_template_de1soc/lab1_template_de1soc {C:/Users/Ryan/Downloads/lab1_template_de1soc/lab1_template_de1soc/Basic_Organ_Solution.v}
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 06:16:56 on May 26,2025
+# vlog -reportprogress 300 -sv -work work "+incdir+C:/Users/Ryan/Downloads/lab1_template_de1soc/lab1_template_de1soc" C:/Users/Ryan/Downloads/lab1_template_de1soc/lab1_template_de1soc/Basic_Organ_Solution.v 
+# -- Compiling module Basic_Organ_Solution
+# ** Error: C:/Users/Ryan/Downloads/lab1_template_de1soc/lab1_template_de1soc/Basic_Organ_Solution.v(449): (vlog-2730) Undefined variable: 'speed_up_event_trigger'.
+# ** Error: C:/Users/Ryan/Downloads/lab1_template_de1soc/lab1_template_de1soc/Basic_Organ_Solution.v(454): (vlog-2730) Undefined variable: 'speed_down_event_trigger'.
+# ** Error: C:/Users/Ryan/Downloads/lab1_template_de1soc/lab1_template_de1soc/Basic_Organ_Solution.v(461): (vlog-2730) Undefined variable: 'speed_up_event_trigger'.
+# ** Error: C:/Users/Ryan/Downloads/lab1_template_de1soc/lab1_template_de1soc/Basic_Organ_Solution.v(462): (vlog-2730) Undefined variable: 'speed_down_event_trigger'.
+# ** Error (suppressible): C:/Users/Ryan/Downloads/lab1_template_de1soc/lab1_template_de1soc/Basic_Organ_Solution.v(512): (vlog-2388) 'scope_sampling_clock_count' already declared in this scope (Basic_Organ_Solution).
+# End time: 06:16:57 on May 26,2025, Elapsed time: 0:00:01
+# Errors: 5, Warnings: 0
+# ** Error: C:/intelFPGA_lite/16.1/modelsim_ase/win32aloem/vlog failed.
+# Error in macro ./Basic_Organ_Solution_run_msim_rtl_verilog.do line 8
+# C:/intelFPGA_lite/16.1/modelsim_ase/win32aloem/vlog failed.
+#     while executing
+# "vlog -sv -work work +incdir+C:/Users/Ryan/Downloads/lab1_template_de1soc/lab1_template_de1soc {C:/Users/Ryan/Downloads/lab1_template_de1soc/lab1_templ..."
+# Load canceled
+vlog -reportprogress 300 -work work C:/Users/Ryan/Downloads/lab1_template_de1soc/lab1_template_de1soc/Basic_Organ_Solution.v
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 06:18:54 on May 26,2025
+# vlog -reportprogress 300 -work work C:/Users/Ryan/Downloads/lab1_template_de1soc/lab1_template_de1soc/Basic_Organ_Solution.v 
+# -- Compiling module Basic_Organ_Solution
+# ** Error: (vlog-13032) C:/Users/Ryan/Downloads/lab1_template_de1soc/lab1_template_de1soc/Basic_Organ_Solution.v(87): near ";": Syntax error.
+# ** Error: C:/Users/Ryan/Downloads/lab1_template_de1soc/lab1_template_de1soc/Basic_Organ_Solution.v(88): (vlog-13205) Syntax error found in the scope following 'logic'. Is there a missing '::'?
+# End time: 06:18:54 on May 26,2025, Elapsed time: 0:00:00
+# Errors: 2, Warnings: 0
+vlog -reportprogress 300 -work work C:/Users/Ryan/Downloads/lab1_template_de1soc/lab1_template_de1soc/Basic_Organ_Solution.v
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 06:18:55 on May 26,2025
+# vlog -reportprogress 300 -work work C:/Users/Ryan/Downloads/lab1_template_de1soc/lab1_template_de1soc/Basic_Organ_Solution.v 
+# -- Compiling module Basic_Organ_Solution
+# ** Error: (vlog-13032) C:/Users/Ryan/Downloads/lab1_template_de1soc/lab1_template_de1soc/Basic_Organ_Solution.v(87): near ";": Syntax error.
+# ** Error: C:/Users/Ryan/Downloads/lab1_template_de1soc/lab1_template_de1soc/Basic_Organ_Solution.v(88): (vlog-13205) Syntax error found in the scope following 'logic'. Is there a missing '::'?
+# End time: 06:18:55 on May 26,2025, Elapsed time: 0:00:00
+# Errors: 2, Warnings: 0
+vlog -reportprogress 300 -work work C:/Users/Ryan/Downloads/lab1_template_de1soc/lab1_template_de1soc/simulation/modelsim/rtl_work/doublesync.v
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 06:19:18 on May 26,2025
+# vlog -reportprogress 300 -work work C:/Users/Ryan/Downloads/lab1_template_de1soc/lab1_template_de1soc/simulation/modelsim/rtl_work/doublesync.v 
+# ** Error: (vlog-7) Failed to open design unit file "C:/Users/Ryan/Downloads/lab1_template_de1soc/lab1_template_de1soc/simulation/modelsim/rtl_work/doublesync.v" in read mode.
+# No such file or directory. (errno = ENOENT)
+# End time: 06:19:18 on May 26,2025, Elapsed time: 0:00:00
+# Errors: 1, Warnings: 0
+vlog -reportprogress 300 -work work C:/Users/Ryan/Downloads/lab1_template_de1soc/lab1_template_de1soc/simulation/modelsim/rtl_work/Basic_Organ_Solution.v
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 06:19:18 on May 26,2025
+# vlog -reportprogress 300 -work work C:/Users/Ryan/Downloads/lab1_template_de1soc/lab1_template_de1soc/simulation/modelsim/rtl_work/Basic_Organ_Solution.v 
+# ** Error: (vlog-7) Failed to open design unit file "C:/Users/Ryan/Downloads/lab1_template_de1soc/lab1_template_de1soc/simulation/modelsim/rtl_work/Basic_Organ_Solution.v" in read mode.
+# No such file or directory. (errno = ENOENT)
+# End time: 06:19:18 on May 26,2025, Elapsed time: 0:00:00
+# Errors: 1, Warnings: 0
+vlog -reportprogress 300 -work work C:/Users/Ryan/Downloads/lab1_template_de1soc/lab1_template_de1soc/simulation/modelsim/rtl_work/ClockDivider.v
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 06:19:18 on May 26,2025
+# vlog -reportprogress 300 -work work C:/Users/Ryan/Downloads/lab1_template_de1soc/lab1_template_de1soc/simulation/modelsim/rtl_work/ClockDivider.v 
+# ** Error: (vlog-7) Failed to open design unit file "C:/Users/Ryan/Downloads/lab1_template_de1soc/lab1_template_de1soc/simulation/modelsim/rtl_work/ClockDivider.v" in read mode.
+# No such file or directory. (errno = ENOENT)
+# End time: 06:19:18 on May 26,2025, Elapsed time: 0:00:00
+# Errors: 1, Warnings: 0
+vlog -reportprogress 300 -work work C:/Users/Ryan/Downloads/lab1_template_de1soc/lab1_template_de1soc/Basic_Organ_Solution.v
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 06:19:33 on May 26,2025
+# vlog -reportprogress 300 -work work C:/Users/Ryan/Downloads/lab1_template_de1soc/lab1_template_de1soc/Basic_Organ_Solution.v 
+# -- Compiling module Basic_Organ_Solution
+# ** Error: (vlog-13032) C:/Users/Ryan/Downloads/lab1_template_de1soc/lab1_template_de1soc/Basic_Organ_Solution.v(87): near ";": Syntax error.
+# ** Error: C:/Users/Ryan/Downloads/lab1_template_de1soc/lab1_template_de1soc/Basic_Organ_Solution.v(88): (vlog-13205) Syntax error found in the scope following 'logic'. Is there a missing '::'?
+# End time: 06:19:33 on May 26,2025, Elapsed time: 0:00:00
+# Errors: 2, Warnings: 0
+vlog -reportprogress 300 -work work C:/Users/Ryan/Downloads/lab1_template_de1soc/lab1_template_de1soc/ClockDivider.v
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 06:19:33 on May 26,2025
+# vlog -reportprogress 300 -work work C:/Users/Ryan/Downloads/lab1_template_de1soc/lab1_template_de1soc/ClockDivider.v 
+# -- Compiling module ClockDivider
+# ** Error: C:/Users/Ryan/Downloads/lab1_template_de1soc/lab1_template_de1soc/ClockDivider.v(3): 'Port' must not be declared to be an array: logic.
+# ** Error: (vlog-13069) C:/Users/Ryan/Downloads/lab1_template_de1soc/lab1_template_de1soc/ClockDivider.v(3): near "divider": syntax error, unexpected IDENTIFIER, expecting ')'.
+# End time: 06:19:33 on May 26,2025, Elapsed time: 0:00:00
+# Errors: 2, Warnings: 0
+vlog -reportprogress 300 -work work C:/Users/Ryan/Downloads/lab1_template_de1soc/lab1_template_de1soc/doublesync.v
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 06:19:33 on May 26,2025
+# vlog -reportprogress 300 -work work C:/Users/Ryan/Downloads/lab1_template_de1soc/lab1_template_de1soc/doublesync.v 
+# -- Compiling module doublesync
+# 
+# Top level modules:
+# 	doublesync
+# End time: 06:19:33 on May 26,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+vlog -reportprogress 300 -work work C:/Users/Ryan/Downloads/lab1_template_de1soc/lab1_template_de1soc/Generate_Arbitrary_Divided_Clk32.v
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 06:19:33 on May 26,2025
+# vlog -reportprogress 300 -work work C:/Users/Ryan/Downloads/lab1_template_de1soc/lab1_template_de1soc/Generate_Arbitrary_Divided_Clk32.v 
+# -- Compiling module Generate_Arbitrary_Divided_Clk32
+# 
+# Top level modules:
+# 	Generate_Arbitrary_Divided_Clk32
+# End time: 06:19:33 on May 26,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+vlog -reportprogress 300 -work work C:/Users/Ryan/Downloads/lab1_template_de1soc/lab1_template_de1soc/LCD_Scope_Encapsulated_pacoblaze_wrapper.v
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 06:19:33 on May 26,2025
+# vlog -reportprogress 300 -work work C:/Users/Ryan/Downloads/lab1_template_de1soc/lab1_template_de1soc/LCD_Scope_Encapsulated_pacoblaze_wrapper.v 
+# -- Compiling module LCD_Scope_Encapsulated_pacoblaze_wrapper
+# 
+# Top level modules:
+# 	LCD_Scope_Encapsulated_pacoblaze_wrapper
+# End time: 06:19:33 on May 26,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+vlog -reportprogress 300 -work work C:/Users/Ryan/Downloads/lab1_template_de1soc/lab1_template_de1soc/scope_capture.v
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 06:19:33 on May 26,2025
+# vlog -reportprogress 300 -work work C:/Users/Ryan/Downloads/lab1_template_de1soc/lab1_template_de1soc/scope_capture.v 
+# -- Compiling module scope_capture
+# 
+# Top level modules:
+# 	scope_capture
+# End time: 06:19:33 on May 26,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+vlog -reportprogress 300 -work work C:/Users/Ryan/Downloads/lab1_template_de1soc/lab1_template_de1soc/widereg.v
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 06:19:33 on May 26,2025
+# vlog -reportprogress 300 -work work C:/Users/Ryan/Downloads/lab1_template_de1soc/lab1_template_de1soc/widereg.v 
+# -- Compiling module widereg
+# 
+# Top level modules:
+# 	widereg
+# End time: 06:19:33 on May 26,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+vlog -reportprogress 300 -work work C:/Users/Ryan/Downloads/lab1_template_de1soc/lab1_template_de1soc/ToneGenerator.v
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 06:19:33 on May 26,2025
+# vlog -reportprogress 300 -work work C:/Users/Ryan/Downloads/lab1_template_de1soc/lab1_template_de1soc/ToneGenerator.v 
+# -- Compiling module ToneGenerator
+# ** Error: (vlog-13069) C:/Users/Ryan/Downloads/lab1_template_de1soc/lab1_template_de1soc/ToneGenerator.v(2): near "clk": syntax error, unexpected IDENTIFIER, expecting ')'.
+# End time: 06:19:33 on May 26,2025, Elapsed time: 0:00:00
+# Errors: 1, Warnings: 0
+vsim -gui -l msim_transcript work.LCD_Scope_Encapsulated_pacoblaze_wrapper
+# vsim -gui -l msim_transcript work.LCD_Scope_Encapsulated_pacoblaze_wrapper 
+# Start time: 06:20:32 on May 26,2025
+# Loading work.LCD_Scope_Encapsulated_pacoblaze_wrapper
+# ** Error: (vsim-3033) C:/Users/Ryan/Downloads/lab1_template_de1soc/lab1_template_de1soc/LCD_Scope_Encapsulated_pacoblaze_wrapper.v(31): Instantiation of 'LCD_Scope_Encapsulated_pacoblaze' failed. The design unit was not found.
+#    Time: 0 ps  Iteration: 0  Instance: /LCD_Scope_Encapsulated_pacoblaze_wrapper File: C:/Users/Ryan/Downloads/lab1_template_de1soc/lab1_template_de1soc/LCD_Scope_Encapsulated_pacoblaze_wrapper.v
+#         Searched libraries:
+#             C:/Users/Ryan/Downloads/lab1_template_de1soc/lab1_template_de1soc/simulation/modelsim/rtl_work
+# Error loading design
+# End time: 06:20:33 on May 26,2025, Elapsed time: 0:00:01
+# Errors: 1, Warnings: 0
+vsim -gui -l msim_transcript rtl_work.LCD_Scope_Encapsulated_pacoblaze_wrapper
+# vsim -gui -l msim_transcript rtl_work.LCD_Scope_Encapsulated_pacoblaze_wrapper 
+# Start time: 06:20:39 on May 26,2025
+# Loading rtl_work.LCD_Scope_Encapsulated_pacoblaze_wrapper
+# ** Error: (vsim-3033) C:/Users/Ryan/Downloads/lab1_template_de1soc/lab1_template_de1soc/LCD_Scope_Encapsulated_pacoblaze_wrapper.v(31): Instantiation of 'LCD_Scope_Encapsulated_pacoblaze' failed. The design unit was not found.
+#    Time: 0 ps  Iteration: 0  Instance: /LCD_Scope_Encapsulated_pacoblaze_wrapper File: C:/Users/Ryan/Downloads/lab1_template_de1soc/lab1_template_de1soc/LCD_Scope_Encapsulated_pacoblaze_wrapper.v
+#         Searched libraries:
+#             C:/Users/Ryan/Downloads/lab1_template_de1soc/lab1_template_de1soc/simulation/modelsim/rtl_work
+# Error loading design
+# End time: 06:20:39 on May 26,2025, Elapsed time: 0:00:00
+# Errors: 1, Warnings: 0

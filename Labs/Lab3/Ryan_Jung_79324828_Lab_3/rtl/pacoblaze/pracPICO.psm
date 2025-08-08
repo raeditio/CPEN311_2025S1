@@ -1,0 +1,160 @@
+; pracPICO.psm
+; Lab 3 – PicoBlaze Integration: LEDR[0] toggle + strength meter on LEDR[9:2]
+
+; ======================================================================================
+; Port Definitions
+CONSTANT LED_PORT, 08              ; LEDR[0] heartbeat output
+CONSTANT LED_METER_PORT, 80        ; LED[7:0] for volume bar
+CONSTANT SAMPLE_INPUT_PORT, 20
+
+; Scratchpad RAM
+CONSTANT ISR_preserve_s0, 00
+CONSTANT ISR_preserve_s1, 01
+CONSTANT ISR_preserve_s2, 02
+CONSTANT ISR_preserve_s3, 03
+CONSTANT LED_STATE,     04
+CONSTANT SUM_LSB,       05
+CONSTANT SUM_MSB,       06
+CONSTANT COUNT,         07
+
+; ======================================================================================
+; Initialization
+cold_start:
+    LOAD s0, 00
+    STORE s0, LED_STATE
+    OUTPUT s0, LED_PORT           ; initialize LEDR[0]
+    STORE s0, SUM_LSB
+    STORE s0, SUM_MSB
+    STORE s0, COUNT
+    ENABLE INTERRUPT
+
+main_loop:
+    CALL delay_loop_1s
+    FETCH s0, LED_STATE
+    XOR s0, 01
+    STORE s0, LED_STATE
+    OUTPUT s0, LED_PORT           ; toggle LEDR[0]
+    JUMP main_loop
+
+; ======================================================================================
+; Interrupt Service Routine (ISR)
+ISR:
+    STORE s0, ISR_preserve_s0
+    STORE s1, ISR_preserve_s1
+    STORE s2, ISR_preserve_s2
+    STORE s3, ISR_preserve_s3
+
+    INPUT s0, SAMPLE_INPUT_PORT
+    TEST s0, 80
+    JUMP Z, is_positive
+    XOR s0, FF
+    ADD s0, 01
+
+is_positive:
+    FETCH s1, SUM_LSB
+    ADD s1, s0
+    STORE s1, SUM_LSB
+
+    FETCH s2, SUM_MSB
+    ADDCY s2, 00
+    STORE s2, SUM_MSB
+
+    FETCH s3, COUNT
+    ADD s3, 01
+    STORE s3, COUNT
+
+    ; Check if 256 samples collected
+    COMPARE s3, 00
+    JUMP NZ, done_ISR
+
+    ; Average is SUM_MSB, map to LED[7:0]
+    FETCH s0, SUM_MSB
+    CALL strength_to_bar
+    OUTPUT s0, LED_METER_PORT
+
+    ; Reset accumulators
+    LOAD s0, 00
+    STORE s0, SUM_LSB
+    STORE s0, SUM_MSB
+    STORE s0, COUNT
+
+done_ISR:
+    FETCH s0, ISR_preserve_s0
+    FETCH s1, ISR_preserve_s1
+    FETCH s2, ISR_preserve_s2
+    FETCH s3, ISR_preserve_s3
+    RETURNI ENABLE
+
+; ======================================================================================
+; Convert strength value to LED bar (LEDR[9:2])
+; Input: s0 = 8-bit unsigned value
+; Output: s0 = LED pattern (e.g., 00111111 for bit 5 => LEDR[9:2])
+strength_to_bar:
+    LOAD s1, 80
+    LOAD s2, 08
+bit_check_loop:
+    TEST s0, s1
+    JUMP NZ, bit_found
+    SR0 s1
+    SUB s2, 01
+    JUMP NZ, bit_check_loop
+    LOAD s0, 00
+    RETURN
+
+bit_found:
+    LOAD s0, 01          ; Start with only LSB set
+shift_bar_loop:
+    SUB s2, 01
+    JUMP Z, shift_done
+    RL s0                ; Shift left to light next higher LED
+    OR s0, 01            ; Keep low bits on (accumulate)
+    JUMP shift_bar_loop
+
+shift_done:
+    RETURN
+
+; ======================================================================================
+; Delay Routines
+delay_loop_1s:
+    LOAD s0, 64
+delay_loop_1s_loop:
+    CALL delay_loop_16ms
+    SUB s0, 01
+    JUMP NZ, delay_loop_1s_loop
+    RETURN
+
+delay_loop_16ms:
+    LOAD s1, 0A
+delay_loop_16ms_loop:
+    CALL delay_loop_1ms
+    SUB s1, 01
+    JUMP NZ, delay_loop_16ms_loop
+    RETURN
+
+delay_loop_1ms:
+    LOAD s2, 19
+delay_loop_1ms_loop:
+    CALL delay_loop_40us
+    SUB s2, 01
+    JUMP NZ, delay_loop_1ms_loop
+    RETURN
+
+delay_loop_40us:
+    LOAD s3, 28
+delay_loop_40us_loop:
+    CALL delay_loop_1us
+    SUB s3, 01
+    JUMP NZ, delay_loop_40us_loop
+    RETURN
+
+delay_loop_1us:
+    LOAD s4, 0B
+delay_loop_1us_loop:
+    SUB s4, 01
+    JUMP NZ, delay_loop_1us_loop
+    RETURN
+
+; ======================================================================================
+; Interrupt Vector
+ADDRESS 3FF
+JUMP ISR

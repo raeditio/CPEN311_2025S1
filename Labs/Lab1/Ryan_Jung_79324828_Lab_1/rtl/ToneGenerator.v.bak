@@ -1,0 +1,22 @@
+module ToneGenerator (
+    input logic clk,
+    input logic [2:0] tone_select,
+    output logic squarewave
+)
+    logic [15:0] divider
+
+    ClockDivider freq_selector (
+        .tone_select(tone_select),
+        .divider(divider)
+    );
+
+    logic [15:0] counter = 0;
+
+    always_ff @(posedge clk)
+        if (counter >= divider) begin
+            counter <= 0;
+            squarewave <= ~squarewave;
+        end else
+            counter <= counter + 1;
+    end
+endmodule

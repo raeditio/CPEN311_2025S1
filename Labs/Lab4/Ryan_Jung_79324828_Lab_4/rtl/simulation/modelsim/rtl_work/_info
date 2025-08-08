@@ -1,0 +1,232 @@
+m255
+K4
+z2
+13
+!s112 1.1
+!i10d 8192
+!i10e 25
+!i10f 100
+cModel Technology
+Z0 dC:/Quartus Projects/Labs/Lab4/Ryan_Jung_79324828_Lab_4/rtl/simulation/modelsim
+Ed_memory
+Z1 w1750137002
+Z2 DPx9 altera_mf 20 altera_mf_components 0 22 m2K6F5NmQKkFhQa^^]15g3
+Z3 DPx3 std 6 textio 0 22 zE1`LPoLg^DX3Oz^4Fj1K3
+Z4 DPx4 ieee 14 std_logic_1164 0 22 eNV`TJ_GofJTzYa?f<@Oe1
+R0
+Z5 8C:/Quartus Projects/Labs/Lab4/Ryan_Jung_79324828_Lab_4/rtl/d_memory.vhd
+Z6 FC:/Quartus Projects/Labs/Lab4/Ryan_Jung_79324828_Lab_4/rtl/d_memory.vhd
+l0
+L42
+V7l`j>g[:@eg;>jHa>TiWj0
+!s100 9`6BA:Ko[8g;kKgW_O_Z<3
+Z7 OV;C;10.5b;63
+31
+Z8 !s110 1750146200
+!i10b 1
+Z9 !s108 1750146200.000000
+Z10 !s90 -reportprogress|300|-93|-work|work|C:/Quartus Projects/Labs/Lab4/Ryan_Jung_79324828_Lab_4/rtl/d_memory.vhd|
+Z11 !s107 C:/Quartus Projects/Labs/Lab4/Ryan_Jung_79324828_Lab_4/rtl/d_memory.vhd|
+!i113 1
+Z12 o-93 -work work
+Z13 tExplicit 1 CvgOpt 0
+Asyn
+R2
+R3
+R4
+DEx4 work 8 d_memory 0 22 7l`j>g[:@eg;>jHa>TiWj0
+l58
+L54
+VHn>GG_eFmTFKVG1aBX`@e3
+!s100 jH]i5JO032ig:6j^:8]7S3
+R7
+31
+R8
+!i10b 1
+R9
+R10
+R11
+!i113 1
+R12
+R13
+Ee_memory_task3_8
+R1
+R2
+R3
+R4
+R0
+Z14 8C:/Quartus Projects/Labs/Lab4/Ryan_Jung_79324828_Lab_4/rtl/e_memory_task3_8.vhd
+Z15 FC:/Quartus Projects/Labs/Lab4/Ryan_Jung_79324828_Lab_4/rtl/e_memory_task3_8.vhd
+l0
+L42
+VS_;BB>cYfc3PgOZzg22Lk0
+!s100 0T?b@?6m6H9nNU:>ikcBi1
+R7
+31
+R8
+!i10b 1
+R9
+Z16 !s90 -reportprogress|300|-93|-work|work|C:/Quartus Projects/Labs/Lab4/Ryan_Jung_79324828_Lab_4/rtl/e_memory_task3_8.vhd|
+Z17 !s107 C:/Quartus Projects/Labs/Lab4/Ryan_Jung_79324828_Lab_4/rtl/e_memory_task3_8.vhd|
+!i113 1
+R12
+R13
+Asyn
+R2
+R3
+R4
+DEx4 work 16 e_memory_task3_8 0 22 S_;BB>cYfc3PgOZzg22Lk0
+l56
+L52
+VfgXSP`>W=[WITzX8j;JEa0
+!s100 YJ7Cm0_YN9ef6HjzOVZog1
+R7
+31
+R8
+!i10b 1
+R9
+R16
+R17
+!i113 1
+R12
+R13
+vksa
+Z18 DXx6 sv_std 3 std 0 22 AD7iAPLo6nTIKk<N0eo=D3
+R8
+!i10b 1
+!s100 2YI52i]aC2;M7NQ6ZB]:L0
+IGe^i_OEOm9h;8ZUT:ATg73
+Z19 VDg1SIo80bB@j0V0VzS_@n1
+!s105 ksa_sv_unit
+S1
+R0
+w1750145892
+8C:/Quartus Projects/Labs/Lab4/Ryan_Jung_79324828_Lab_4/rtl/ksa.sv
+FC:/Quartus Projects/Labs/Lab4/Ryan_Jung_79324828_Lab_4/rtl/ksa.sv
+L0 1
+Z20 OV;L;10.5b;63
+r1
+!s85 0
+31
+R9
+!s107 C:/Quartus Projects/Labs/Lab4/Ryan_Jung_79324828_Lab_4/rtl/ksa.sv|
+!s90 -reportprogress|300|-sv|-work|work|+incdir+C:/Quartus Projects/Labs/Lab4/Ryan_Jung_79324828_Lab_4/rtl|C:/Quartus Projects/Labs/Lab4/Ryan_Jung_79324828_Lab_4/rtl/ksa.sv|
+!i113 1
+Z21 o-sv -work work
+Z22 !s92 -sv -work work {+incdir+C:/Quartus Projects/Labs/Lab4/Ryan_Jung_79324828_Lab_4/rtl}
+Z23 tCvgOpt 0
+vksa_fsm
+R18
+!s110 1750146338
+!i10b 1
+!s100 zPhVFT2?h1=4R@2A]8;z^0
+IeUPTBmdNS>Lm2aF`Uc0B21
+R19
+!s105 ksa_fsm_sv_unit
+S1
+R0
+w1750145519
+8C:/Quartus Projects/Labs/Lab4/Ryan_Jung_79324828_Lab_4/rtl/ksa_fsm.sv
+FC:/Quartus Projects/Labs/Lab4/Ryan_Jung_79324828_Lab_4/rtl/ksa_fsm.sv
+L0 1
+R20
+r1
+!s85 0
+31
+!s108 1750146338.000000
+!s107 C:/Quartus Projects/Labs/Lab4/Ryan_Jung_79324828_Lab_4/rtl/ksa_fsm.sv|
+!s90 -reportprogress|300|-work|work|C:/Quartus Projects/Labs/Lab4/Ryan_Jung_79324828_Lab_4/rtl/ksa_fsm.sv|
+!i113 1
+Z24 o-work work
+R23
+Es_memory
+R1
+R2
+R3
+R4
+R0
+Z25 8C:/Quartus Projects/Labs/Lab4/Ryan_Jung_79324828_Lab_4/rtl/s_memory.vhd
+Z26 FC:/Quartus Projects/Labs/Lab4/Ryan_Jung_79324828_Lab_4/rtl/s_memory.vhd
+l0
+L42
+Vj_?GP?@5j@>GL>iO2]OQ:0
+!s100 Y:Yd4b9103[fLFanGfGfR0
+R7
+31
+R8
+!i10b 1
+R9
+Z27 !s90 -reportprogress|300|-93|-work|work|C:/Quartus Projects/Labs/Lab4/Ryan_Jung_79324828_Lab_4/rtl/s_memory.vhd|
+Z28 !s107 C:/Quartus Projects/Labs/Lab4/Ryan_Jung_79324828_Lab_4/rtl/s_memory.vhd|
+!i113 1
+R12
+R13
+Asyn
+R2
+R3
+R4
+DEx4 work 8 s_memory 0 22 j_?GP?@5j@>GL>iO2]OQ:0
+l58
+L54
+Vhelk>d?4IWX3BoclLQbVm2
+!s100 NBGU@0FJFzoJLQ_N_PSFT2
+R7
+31
+R8
+!i10b 1
+R9
+R27
+R28
+!i113 1
+R12
+R13
+vSevenSegmentDisplayDecoder
+R18
+R8
+!i10b 1
+!s100 OjTg1ZPMmHD7m_AB`hWUi1
+Ia8b9gABBeB_Dg;C=z7>lO1
+R19
+!s105 sevensegmentdisplaydecoder_v_unit
+S1
+R0
+w1750039947
+8C:/Quartus Projects/Labs/Lab4/Ryan_Jung_79324828_Lab_4/rtl/sevensegmentdisplaydecoder.v
+FC:/Quartus Projects/Labs/Lab4/Ryan_Jung_79324828_Lab_4/rtl/sevensegmentdisplaydecoder.v
+L0 1
+R20
+r1
+!s85 0
+31
+R9
+!s107 C:/Quartus Projects/Labs/Lab4/Ryan_Jung_79324828_Lab_4/rtl/sevensegmentdisplaydecoder.v|
+!s90 -reportprogress|300|-sv|-work|work|+incdir+C:/Quartus Projects/Labs/Lab4/Ryan_Jung_79324828_Lab_4/rtl|C:/Quartus Projects/Labs/Lab4/Ryan_Jung_79324828_Lab_4/rtl/sevensegmentdisplaydecoder.v|
+!i113 1
+R21
+R22
+R23
+n@seven@segment@display@decoder
+vtb_ksa_fsm
+R18
+!s110 1750146409
+!i10b 1
+!s100 G7?^D4h1^zQM9PMUEQZn52
+IRIoNAZQI8YBK>hiZ5ikN`2
+R19
+!s105 tb_ksa_fsm_sv_unit
+S1
+R0
+w1750146406
+8C:/Quartus Projects/Labs/Lab4/Ryan_Jung_79324828_Lab_4/rtl/tb_ksa_fsm.sv
+FC:/Quartus Projects/Labs/Lab4/Ryan_Jung_79324828_Lab_4/rtl/tb_ksa_fsm.sv
+L0 3
+R20
+r1
+!s85 0
+31
+!s108 1750146409.000000
+!s107 C:/Quartus Projects/Labs/Lab4/Ryan_Jung_79324828_Lab_4/rtl/tb_ksa_fsm.sv|
+!s90 -reportprogress|300|-work|work|C:/Quartus Projects/Labs/Lab4/Ryan_Jung_79324828_Lab_4/rtl/tb_ksa_fsm.sv|
+!i113 1
+R24
+R23

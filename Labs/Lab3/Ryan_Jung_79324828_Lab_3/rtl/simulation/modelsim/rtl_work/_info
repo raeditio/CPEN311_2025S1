@@ -1,0 +1,135 @@
+m255
+K4
+z2
+13
+!s112 1.1
+!i10d 8192
+!i10e 25
+!i10f 100
+cModel Technology
+Z0 dC:/Quartus Projects/Labs/Lab2/Ryan_Jung_79324828_Lab_2/rtl/simulation/modelsim
+vFlashAddressCounter
+Z1 DXx6 sv_std 3 std 0 22 AD7iAPLo6nTIKk<N0eo=D3
+Z2 !s110 1749158911
+!i10b 1
+!s100 jCEc15;ZB@f8<i^lmVDb;3
+IN8OJX4AcGYDEX]K]QBnHY3
+Z3 VDg1SIo80bB@j0V0VzS_@n1
+!s105 FlashAddressCounter_sv_unit
+S1
+R0
+w1749158113
+8C:/Quartus Projects/Labs/Lab2/Ryan_Jung_79324828_Lab_2/rtl/FlashAddressCounter.sv
+FC:/Quartus Projects/Labs/Lab2/Ryan_Jung_79324828_Lab_2/rtl/FlashAddressCounter.sv
+L0 1
+Z4 OV;L;10.5b;63
+r1
+!s85 0
+31
+Z5 !s108 1749158911.000000
+!s107 C:/Quartus Projects/Labs/Lab2/Ryan_Jung_79324828_Lab_2/rtl/FlashAddressCounter.sv|
+!s90 -reportprogress|300|-work|work|C:/Quartus Projects/Labs/Lab2/Ryan_Jung_79324828_Lab_2/rtl/FlashAddressCounter.sv|
+!i113 1
+Z6 o-work work
+Z7 tCvgOpt 0
+n@flash@address@counter
+vFlashReadStimulus
+R1
+R2
+!i10b 1
+!s100 M4V?PaIKX@B7FhZY<mcL?1
+IS51ejjL4Tc=:<dTO:OoVJ1
+R3
+!s105 FlashReadStimulus_sv_unit
+S1
+R0
+w1748932327
+8C:/Quartus Projects/Labs/Lab2/Ryan_Jung_79324828_Lab_2/rtl/FlashReadStimulus.sv
+FC:/Quartus Projects/Labs/Lab2/Ryan_Jung_79324828_Lab_2/rtl/FlashReadStimulus.sv
+L0 1
+R4
+r1
+!s85 0
+31
+R5
+!s107 C:/Quartus Projects/Labs/Lab2/Ryan_Jung_79324828_Lab_2/rtl/FlashReadStimulus.sv|
+!s90 -reportprogress|300|-work|work|C:/Quartus Projects/Labs/Lab2/Ryan_Jung_79324828_Lab_2/rtl/FlashReadStimulus.sv|
+!i113 1
+R6
+R7
+n@flash@read@stimulus
+vFrequencyDivider44kHz
+R1
+R2
+!i10b 1
+!s100 :HAdCdJMW<80=XHmg6I``3
+I7NFBYocMV4D>=LfB_F>WV3
+R3
+!s105 FrequencyDivider44kHz_sv_unit
+S1
+R0
+w1748932331
+8C:/Quartus Projects/Labs/Lab2/Ryan_Jung_79324828_Lab_2/rtl/FrequencyDivider44kHz.sv
+FC:/Quartus Projects/Labs/Lab2/Ryan_Jung_79324828_Lab_2/rtl/FrequencyDivider44kHz.sv
+L0 1
+R4
+r1
+!s85 0
+31
+R5
+!s107 C:/Quartus Projects/Labs/Lab2/Ryan_Jung_79324828_Lab_2/rtl/FrequencyDivider44kHz.sv|
+!s90 -reportprogress|300|-work|work|C:/Quartus Projects/Labs/Lab2/Ryan_Jung_79324828_Lab_2/rtl/FrequencyDivider44kHz.sv|
+!i113 1
+R6
+R7
+n@frequency@divider44k@hz
+vReadFlash
+R1
+R2
+!i10b 1
+!s100 YL;affOERg[dJEYTJN3Af3
+I`6TRYM<IX=och^3IK_CYS3
+R3
+!s105 ReadFlash_sv_unit
+S1
+R0
+w1749158427
+8C:/Quartus Projects/Labs/Lab2/Ryan_Jung_79324828_Lab_2/rtl/ReadFlash.sv
+FC:/Quartus Projects/Labs/Lab2/Ryan_Jung_79324828_Lab_2/rtl/ReadFlash.sv
+L0 1
+R4
+r1
+!s85 0
+31
+R5
+!s107 C:/Quartus Projects/Labs/Lab2/Ryan_Jung_79324828_Lab_2/rtl/ReadFlash.sv|
+!s90 -reportprogress|300|-work|work|C:/Quartus Projects/Labs/Lab2/Ryan_Jung_79324828_Lab_2/rtl/ReadFlash.sv|
+!i113 1
+R6
+R7
+n@read@flash
+vtb_ReadFlash
+R1
+!s110 1749159008
+!i10b 1
+!s100 GdD@^;JVb1Di88VMaW63I3
+I5zZk=5dG@dT[VO2Z1R=`=2
+R3
+!s105 tb_solution_sv_unit
+S1
+R0
+w1749159003
+8C:/Quartus Projects/Labs/Lab2/Ryan_Jung_79324828_Lab_2/rtl/tb_solution.sv
+FC:/Quartus Projects/Labs/Lab2/Ryan_Jung_79324828_Lab_2/rtl/tb_solution.sv
+L0 3
+R4
+r1
+!s85 0
+31
+!s108 1749159008.000000
+!s107 C:/Quartus Projects/Labs/Lab2/Ryan_Jung_79324828_Lab_2/rtl/tb_solution.sv|
+!s90 -reportprogress|300|-work|work|C:/Quartus Projects/Labs/Lab2/Ryan_Jung_79324828_Lab_2/rtl/tb_solution.sv|
+!i113 1
+R6
+R7
+ntb_@read@flash

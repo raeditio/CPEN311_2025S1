@@ -1,0 +1,731 @@
+# Reading C:/intelFPGA_lite/16.1/modelsim_ase/tcl/vsim/pref.tcl
+# do dds_and_nios_lab_run_msim_rtl_systemverilog.do
+# if {[file exists rtl_work]} {
+# 	vdel -lib rtl_work -all
+# }
+# vlib rtl_work
+# vmap work rtl_work
+# Model Technology ModelSim - Intel FPGA Edition vmap 10.5b Lib Mapping Utility 2016.10 Oct  5 2016
+# vmap work rtl_work 
+# Copying C:/intelFPGA_lite/16.1/modelsim_ase/win32aloem/../modelsim.ini to modelsim.ini
+# Modifying modelsim.ini
+# 
+# vlog -sv -work work +incdir+C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl {C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/sdram1.v}
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 20:51:32 on Jun 23,2025
+# vlog -reportprogress 300 -sv -work work "+incdir+C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl" C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/sdram1.v 
+# -- Compiling module sdram1
+# 
+# Top level modules:
+# 	sdram1
+# End time: 20:51:32 on Jun 23,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# vlog -sv -work work +incdir+C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl {C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/plot_graph.v}
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 20:51:32 on Jun 23,2025
+# vlog -reportprogress 300 -sv -work work "+incdir+C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl" C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/plot_graph.v 
+# -- Compiling module plot_graph
+# 
+# Top level modules:
+# 	plot_graph
+# End time: 20:51:32 on Jun 23,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# vlog -sv -work work +incdir+C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl {C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/FFXII_LB_Cursor2.v}
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 20:51:32 on Jun 23,2025
+# vlog -reportprogress 300 -sv -work work "+incdir+C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl" C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/FFXII_LB_Cursor2.v 
+# -- Compiling module FFXII_LB_Cursor2
+# 
+# Top level modules:
+# 	FFXII_LB_Cursor2
+# End time: 20:51:32 on Jun 23,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# vlog -sv -work work +incdir+C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl {C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/FFXII_LB_Cursor.v}
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 20:51:32 on Jun 23,2025
+# vlog -reportprogress 300 -sv -work work "+incdir+C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl" C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/FFXII_LB_Cursor.v 
+# -- Compiling module FFXII_LB_Cursor
+# 
+# Top level modules:
+# 	FFXII_LB_Cursor
+# End time: 20:51:32 on Jun 23,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# vlog -sv -work work +incdir+C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl {C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/Cursor.v}
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 20:51:32 on Jun 23,2025
+# vlog -reportprogress 300 -sv -work work "+incdir+C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl" C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/Cursor.v 
+# -- Compiling module Cursor
+# 
+# Top level modules:
+# 	Cursor
+# End time: 20:51:32 on Jun 23,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# vlog -sv -work work +incdir+C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl {C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/hack_ltm_sincronization.v}
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 20:51:32 on Jun 23,2025
+# vlog -reportprogress 300 -sv -work work "+incdir+C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl" C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/hack_ltm_sincronization.v 
+# -- Compiling module hack_ltm_sincronization
+# 
+# Top level modules:
+# 	hack_ltm_sincronization
+# End time: 20:51:32 on Jun 23,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# vlog -sv -work work +incdir+C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl {C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/PS2_ScanCodeReader.v}
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 20:51:32 on Jun 23,2025
+# vlog -reportprogress 300 -sv -work work "+incdir+C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl" C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/PS2_ScanCodeReader.v 
+# -- Compiling module PS2_ScanCodeReader
+# 
+# Top level modules:
+# 	PS2_ScanCodeReader
+# End time: 20:51:32 on Jun 23,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# vlog -sv -work work +incdir+C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl {C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/Keyboard_Controller.v}
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 20:51:32 on Jun 23,2025
+# vlog -reportprogress 300 -sv -work work "+incdir+C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl" C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/Keyboard_Controller.v 
+# -- Compiling module Keyboard_Controller
+# 
+# Top level modules:
+# 	Keyboard_Controller
+# End time: 20:51:32 on Jun 23,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# vlog -sv -work work +incdir+C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl {C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/generate_arbitrary_divided_clk32.v}
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 20:51:32 on Jun 23,2025
+# vlog -reportprogress 300 -sv -work work "+incdir+C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl" C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/generate_arbitrary_divided_clk32.v 
+# -- Compiling module Generate_Arbitrary_Divided_Clk32
+# 
+# Top level modules:
+# 	Generate_Arbitrary_Divided_Clk32
+# End time: 20:51:32 on Jun 23,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# vlog -sv -work work +incdir+C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl {C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/doublesync_no_reset.v}
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 20:51:32 on Jun 23,2025
+# vlog -reportprogress 300 -sv -work work "+incdir+C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl" C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/doublesync_no_reset.v 
+# -- Compiling module doublesync_no_reset
+# 
+# Top level modules:
+# 	doublesync_no_reset
+# End time: 20:51:32 on Jun 23,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# vlog -sv -work work +incdir+C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl {C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/ScanCodeToEvent.v}
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 20:51:32 on Jun 23,2025
+# vlog -reportprogress 300 -sv -work work "+incdir+C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl" C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/ScanCodeToEvent.v 
+# -- Compiling module ScanCodeToEvent
+# 
+# Top level modules:
+# 	ScanCodeToEvent
+# End time: 20:51:32 on Jun 23,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# vlib DE1_SoC_QSYS
+# vmap DE1_SoC_QSYS DE1_SoC_QSYS
+# Model Technology ModelSim - Intel FPGA Edition vmap 10.5b Lib Mapping Utility 2016.10 Oct  5 2016
+# vmap DE1_SoC_QSYS DE1_SoC_QSYS 
+# Modifying modelsim.ini
+# vlog -sv -work DE1_SoC_QSYS +incdir+C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/DE1_SoC_QSYS/synthesis {C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/DE1_SoC_QSYS/synthesis/DE1_SoC_QSYS.v}
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 20:51:32 on Jun 23,2025
+# vlog -reportprogress 300 -sv -work DE1_SoC_QSYS "+incdir+C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/DE1_SoC_QSYS/synthesis" C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/DE1_SoC_QSYS/synthesis/DE1_SoC_QSYS.v 
+# -- Compiling module DE1_SoC_QSYS
+# 
+# Top level modules:
+# 	DE1_SoC_QSYS
+# End time: 20:51:32 on Jun 23,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# vlog -sv -work DE1_SoC_QSYS +incdir+C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/DE1_SoC_QSYS/synthesis/submodules {C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/DE1_SoC_QSYS/synthesis/submodules/altera_reset_controller.v}
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 20:51:32 on Jun 23,2025
+# vlog -reportprogress 300 -sv -work DE1_SoC_QSYS "+incdir+C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/DE1_SoC_QSYS/synthesis/submodules" C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/DE1_SoC_QSYS/synthesis/submodules/altera_reset_controller.v 
+# -- Compiling module altera_reset_controller
+# 
+# Top level modules:
+# 	altera_reset_controller
+# End time: 20:51:32 on Jun 23,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# vlog -sv -work DE1_SoC_QSYS +incdir+C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/DE1_SoC_QSYS/synthesis/submodules {C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/DE1_SoC_QSYS/synthesis/submodules/altera_reset_synchronizer.v}
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 20:51:32 on Jun 23,2025
+# vlog -reportprogress 300 -sv -work DE1_SoC_QSYS "+incdir+C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/DE1_SoC_QSYS/synthesis/submodules" C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/DE1_SoC_QSYS/synthesis/submodules/altera_reset_synchronizer.v 
+# -- Compiling module altera_reset_synchronizer
+# 
+# Top level modules:
+# 	altera_reset_synchronizer
+# End time: 20:51:32 on Jun 23,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# vlog -sv -work DE1_SoC_QSYS +incdir+C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/DE1_SoC_QSYS/synthesis/submodules {C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/DE1_SoC_QSYS/synthesis/submodules/DE1_SoC_QSYS_mm_interconnect_0.v}
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 20:51:32 on Jun 23,2025
+# vlog -reportprogress 300 -sv -work DE1_SoC_QSYS "+incdir+C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/DE1_SoC_QSYS/synthesis/submodules" C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/DE1_SoC_QSYS/synthesis/submodules/DE1_SoC_QSYS_mm_interconnect_0.v 
+# -- Compiling module DE1_SoC_QSYS_mm_interconnect_0
+# 
+# Top level modules:
+# 	DE1_SoC_QSYS_mm_interconnect_0
+# End time: 20:51:32 on Jun 23,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# vlog -sv -work DE1_SoC_QSYS +incdir+C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/DE1_SoC_QSYS/synthesis/submodules {C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/DE1_SoC_QSYS/synthesis/submodules/DE1_SoC_QSYS_mm_interconnect_0_avalon_st_adapter_010.v}
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 20:51:32 on Jun 23,2025
+# vlog -reportprogress 300 -sv -work DE1_SoC_QSYS "+incdir+C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/DE1_SoC_QSYS/synthesis/submodules" C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/DE1_SoC_QSYS/synthesis/submodules/DE1_SoC_QSYS_mm_interconnect_0_avalon_st_adapter_010.v 
+# -- Compiling module DE1_SoC_QSYS_mm_interconnect_0_avalon_st_adapter_010
+# 
+# Top level modules:
+# 	DE1_SoC_QSYS_mm_interconnect_0_avalon_st_adapter_010
+# End time: 20:51:32 on Jun 23,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# vlog -sv -work DE1_SoC_QSYS +incdir+C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/DE1_SoC_QSYS/synthesis/submodules {C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/DE1_SoC_QSYS/synthesis/submodules/DE1_SoC_QSYS_mm_interconnect_0_avalon_st_adapter.v}
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 20:51:32 on Jun 23,2025
+# vlog -reportprogress 300 -sv -work DE1_SoC_QSYS "+incdir+C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/DE1_SoC_QSYS/synthesis/submodules" C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/DE1_SoC_QSYS/synthesis/submodules/DE1_SoC_QSYS_mm_interconnect_0_avalon_st_adapter.v 
+# -- Compiling module DE1_SoC_QSYS_mm_interconnect_0_avalon_st_adapter
+# 
+# Top level modules:
+# 	DE1_SoC_QSYS_mm_interconnect_0_avalon_st_adapter
+# End time: 20:51:32 on Jun 23,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# vlog -sv -work DE1_SoC_QSYS +incdir+C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/DE1_SoC_QSYS/synthesis/submodules {C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/DE1_SoC_QSYS/synthesis/submodules/DE1_SoC_QSYS_vga.v}
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 20:51:33 on Jun 23,2025
+# vlog -reportprogress 300 -sv -work DE1_SoC_QSYS "+incdir+C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/DE1_SoC_QSYS/synthesis/submodules" C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/DE1_SoC_QSYS/synthesis/submodules/DE1_SoC_QSYS_vga.v 
+# -- Compiling module DE1_SoC_QSYS_vga
+# 
+# Top level modules:
+# 	DE1_SoC_QSYS_vga
+# End time: 20:51:33 on Jun 23,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# vlog -sv -work DE1_SoC_QSYS +incdir+C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/DE1_SoC_QSYS/synthesis/submodules {C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/DE1_SoC_QSYS/synthesis/submodules/DE1_SoC_QSYS_vga_vga_clk.v}
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 20:51:33 on Jun 23,2025
+# vlog -reportprogress 300 -sv -work DE1_SoC_QSYS "+incdir+C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/DE1_SoC_QSYS/synthesis/submodules" C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/DE1_SoC_QSYS/synthesis/submodules/DE1_SoC_QSYS_vga_vga_clk.v 
+# -- Compiling module DE1_SoC_QSYS_vga_vga_clk
+# 
+# Top level modules:
+# 	DE1_SoC_QSYS_vga_vga_clk
+# End time: 20:51:33 on Jun 23,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# vlog -sv -work DE1_SoC_QSYS +incdir+C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/DE1_SoC_QSYS/synthesis/submodules {C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/DE1_SoC_QSYS/synthesis/submodules/alt_vipvfr131_vfr.v}
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 20:51:33 on Jun 23,2025
+# vlog -reportprogress 300 -sv -work DE1_SoC_QSYS "+incdir+C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/DE1_SoC_QSYS/synthesis/submodules" C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/DE1_SoC_QSYS/synthesis/submodules/alt_vipvfr131_vfr.v 
+# -- Compiling module alt_vipvfr131_vfr
+# 
+# Top level modules:
+# 	alt_vipvfr131_vfr
+# End time: 20:51:33 on Jun 23,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# vlog -sv -work DE1_SoC_QSYS +incdir+C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/DE1_SoC_QSYS/synthesis/submodules {C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/DE1_SoC_QSYS/synthesis/submodules/alt_vipvfr131_vfr_controller.v}
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 20:51:33 on Jun 23,2025
+# vlog -reportprogress 300 -sv -work DE1_SoC_QSYS "+incdir+C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/DE1_SoC_QSYS/synthesis/submodules" C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/DE1_SoC_QSYS/synthesis/submodules/alt_vipvfr131_vfr_controller.v 
+# -- Compiling module alt_vipvfr131_vfr_controller
+# 
+# Top level modules:
+# 	alt_vipvfr131_vfr_controller
+# End time: 20:51:33 on Jun 23,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# vlog -sv -work DE1_SoC_QSYS +incdir+C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/DE1_SoC_QSYS/synthesis/submodules {C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/DE1_SoC_QSYS/synthesis/submodules/alt_vipvfr131_vfr_control_packet_encoder.v}
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 20:51:33 on Jun 23,2025
+# vlog -reportprogress 300 -sv -work DE1_SoC_QSYS "+incdir+C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/DE1_SoC_QSYS/synthesis/submodules" C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/DE1_SoC_QSYS/synthesis/submodules/alt_vipvfr131_vfr_control_packet_encoder.v 
+# -- Compiling module alt_vipvfr131_vfr_control_packet_encoder
+# 
+# Top level modules:
+# 	alt_vipvfr131_vfr_control_packet_encoder
+# End time: 20:51:33 on Jun 23,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# vlog -sv -work DE1_SoC_QSYS +incdir+C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/DE1_SoC_QSYS/synthesis/submodules {C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/DE1_SoC_QSYS/synthesis/submodules/alt_vipvfr131_prc.v}
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 20:51:33 on Jun 23,2025
+# vlog -reportprogress 300 -sv -work DE1_SoC_QSYS "+incdir+C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/DE1_SoC_QSYS/synthesis/submodules" C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/DE1_SoC_QSYS/synthesis/submodules/alt_vipvfr131_prc.v 
+# -- Compiling module alt_vipvfr131_prc
+# 
+# Top level modules:
+# 	alt_vipvfr131_prc
+# End time: 20:51:33 on Jun 23,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# vlog -sv -work DE1_SoC_QSYS +incdir+C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/DE1_SoC_QSYS/synthesis/submodules {C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/DE1_SoC_QSYS/synthesis/submodules/alt_vipvfr131_prc_core.v}
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 20:51:33 on Jun 23,2025
+# vlog -reportprogress 300 -sv -work DE1_SoC_QSYS "+incdir+C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/DE1_SoC_QSYS/synthesis/submodules" C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/DE1_SoC_QSYS/synthesis/submodules/alt_vipvfr131_prc_core.v 
+# -- Compiling module alt_vipvfr131_prc_core
+# 
+# Top level modules:
+# 	alt_vipvfr131_prc_core
+# End time: 20:51:33 on Jun 23,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# vlog -sv -work DE1_SoC_QSYS +incdir+C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/DE1_SoC_QSYS/synthesis/submodules {C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/DE1_SoC_QSYS/synthesis/submodules/alt_vipvfr131_prc_read_master.v}
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 20:51:33 on Jun 23,2025
+# vlog -reportprogress 300 -sv -work DE1_SoC_QSYS "+incdir+C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/DE1_SoC_QSYS/synthesis/submodules" C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/DE1_SoC_QSYS/synthesis/submodules/alt_vipvfr131_prc_read_master.v 
+# -- Compiling module alt_vipvfr131_prc_read_master
+# 
+# Top level modules:
+# 	alt_vipvfr131_prc_read_master
+# End time: 20:51:33 on Jun 23,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# vlog -sv -work DE1_SoC_QSYS +incdir+C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/DE1_SoC_QSYS/synthesis/submodules {C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/DE1_SoC_QSYS/synthesis/submodules/alt_vipvfr131_common_avalon_mm_slave.v}
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 20:51:33 on Jun 23,2025
+# vlog -reportprogress 300 -sv -work DE1_SoC_QSYS "+incdir+C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/DE1_SoC_QSYS/synthesis/submodules" C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/DE1_SoC_QSYS/synthesis/submodules/alt_vipvfr131_common_avalon_mm_slave.v 
+# -- Compiling module alt_vipvfr131_common_avalon_mm_slave
+# 
+# Top level modules:
+# 	alt_vipvfr131_common_avalon_mm_slave
+# End time: 20:51:33 on Jun 23,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# vlog -sv -work DE1_SoC_QSYS +incdir+C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/DE1_SoC_QSYS/synthesis/submodules {C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/DE1_SoC_QSYS/synthesis/submodules/alt_vipvfr131_common_stream_output.v}
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 20:51:33 on Jun 23,2025
+# vlog -reportprogress 300 -sv -work DE1_SoC_QSYS "+incdir+C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/DE1_SoC_QSYS/synthesis/submodules" C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/DE1_SoC_QSYS/synthesis/submodules/alt_vipvfr131_common_stream_output.v 
+# -- Compiling module alt_vipvfr131_common_stream_output
+# 
+# Top level modules:
+# 	alt_vipvfr131_common_stream_output
+# End time: 20:51:33 on Jun 23,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# vlog -sv -work DE1_SoC_QSYS +incdir+C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/DE1_SoC_QSYS/synthesis/submodules {C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/DE1_SoC_QSYS/synthesis/submodules/alt_vipitc131_IS2Vid_calculate_mode.v}
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 20:51:33 on Jun 23,2025
+# vlog -reportprogress 300 -sv -work DE1_SoC_QSYS "+incdir+C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/DE1_SoC_QSYS/synthesis/submodules" C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/DE1_SoC_QSYS/synthesis/submodules/alt_vipitc131_IS2Vid_calculate_mode.v 
+# -- Compiling module alt_vipitc131_IS2Vid_calculate_mode
+# 
+# Top level modules:
+# 	alt_vipitc131_IS2Vid_calculate_mode
+# End time: 20:51:33 on Jun 23,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# vlog -sv -work DE1_SoC_QSYS +incdir+C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/DE1_SoC_QSYS/synthesis/submodules {C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/DE1_SoC_QSYS/synthesis/submodules/alt_vipitc131_IS2Vid_control.v}
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 20:51:33 on Jun 23,2025
+# vlog -reportprogress 300 -sv -work DE1_SoC_QSYS "+incdir+C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/DE1_SoC_QSYS/synthesis/submodules" C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/DE1_SoC_QSYS/synthesis/submodules/alt_vipitc131_IS2Vid_control.v 
+# -- Compiling module alt_vipitc131_IS2Vid_control
+# 
+# Top level modules:
+# 	alt_vipitc131_IS2Vid_control
+# End time: 20:51:33 on Jun 23,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# vlog -sv -work DE1_SoC_QSYS +incdir+C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/DE1_SoC_QSYS/synthesis/submodules {C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/DE1_SoC_QSYS/synthesis/submodules/alt_vipitc131_IS2Vid_statemachine.v}
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 20:51:33 on Jun 23,2025
+# vlog -reportprogress 300 -sv -work DE1_SoC_QSYS "+incdir+C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/DE1_SoC_QSYS/synthesis/submodules" C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/DE1_SoC_QSYS/synthesis/submodules/alt_vipitc131_IS2Vid_statemachine.v 
+# -- Compiling module alt_vipitc131_IS2Vid_statemachine
+# 
+# Top level modules:
+# 	alt_vipitc131_IS2Vid_statemachine
+# End time: 20:51:33 on Jun 23,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# vlog -sv -work DE1_SoC_QSYS +incdir+C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/DE1_SoC_QSYS/synthesis/submodules {C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/DE1_SoC_QSYS/synthesis/submodules/alt_vipitc131_common_fifo.v}
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 20:51:33 on Jun 23,2025
+# vlog -reportprogress 300 -sv -work DE1_SoC_QSYS "+incdir+C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/DE1_SoC_QSYS/synthesis/submodules" C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/DE1_SoC_QSYS/synthesis/submodules/alt_vipitc131_common_fifo.v 
+# -- Compiling module alt_vipitc131_common_fifo
+# 
+# Top level modules:
+# 	alt_vipitc131_common_fifo
+# End time: 20:51:33 on Jun 23,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# vlog -sv -work DE1_SoC_QSYS +incdir+C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/DE1_SoC_QSYS/synthesis/submodules {C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/DE1_SoC_QSYS/synthesis/submodules/alt_vipitc131_common_generic_count.v}
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 20:51:33 on Jun 23,2025
+# vlog -reportprogress 300 -sv -work DE1_SoC_QSYS "+incdir+C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/DE1_SoC_QSYS/synthesis/submodules" C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/DE1_SoC_QSYS/synthesis/submodules/alt_vipitc131_common_generic_count.v 
+# -- Compiling module alt_vipitc131_common_generic_count
+# 
+# Top level modules:
+# 	alt_vipitc131_common_generic_count
+# End time: 20:51:33 on Jun 23,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# vlog -sv -work DE1_SoC_QSYS +incdir+C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/DE1_SoC_QSYS/synthesis/submodules {C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/DE1_SoC_QSYS/synthesis/submodules/alt_vipitc131_common_sync.v}
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 20:51:33 on Jun 23,2025
+# vlog -reportprogress 300 -sv -work DE1_SoC_QSYS "+incdir+C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/DE1_SoC_QSYS/synthesis/submodules" C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/DE1_SoC_QSYS/synthesis/submodules/alt_vipitc131_common_sync.v 
+# -- Compiling module alt_vipitc131_common_sync
+# 
+# Top level modules:
+# 	alt_vipitc131_common_sync
+# End time: 20:51:33 on Jun 23,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# vlog -sv -work DE1_SoC_QSYS +incdir+C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/DE1_SoC_QSYS/synthesis/submodules {C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/DE1_SoC_QSYS/synthesis/submodules/alt_vipitc131_common_trigger_sync.v}
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 20:51:33 on Jun 23,2025
+# vlog -reportprogress 300 -sv -work DE1_SoC_QSYS "+incdir+C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/DE1_SoC_QSYS/synthesis/submodules" C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/DE1_SoC_QSYS/synthesis/submodules/alt_vipitc131_common_trigger_sync.v 
+# -- Compiling module alt_vipitc131_common_trigger_sync
+# 
+# Top level modules:
+# 	alt_vipitc131_common_trigger_sync
+# End time: 20:51:33 on Jun 23,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# vlog -sv -work DE1_SoC_QSYS +incdir+C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/DE1_SoC_QSYS/synthesis/submodules {C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/DE1_SoC_QSYS/synthesis/submodules/DE1_SoC_QSYS_timer.v}
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 20:51:33 on Jun 23,2025
+# vlog -reportprogress 300 -sv -work DE1_SoC_QSYS "+incdir+C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/DE1_SoC_QSYS/synthesis/submodules" C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/DE1_SoC_QSYS/synthesis/submodules/DE1_SoC_QSYS_timer.v 
+# -- Compiling module DE1_SoC_QSYS_timer
+# 
+# Top level modules:
+# 	DE1_SoC_QSYS_timer
+# End time: 20:51:34 on Jun 23,2025, Elapsed time: 0:00:01
+# Errors: 0, Warnings: 0
+# vlog -sv -work DE1_SoC_QSYS +incdir+C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/DE1_SoC_QSYS/synthesis/submodules {C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/DE1_SoC_QSYS/synthesis/submodules/DE1_SoC_QSYS_sysid_qsys.v}
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 20:51:34 on Jun 23,2025
+# vlog -reportprogress 300 -sv -work DE1_SoC_QSYS "+incdir+C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/DE1_SoC_QSYS/synthesis/submodules" C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/DE1_SoC_QSYS/synthesis/submodules/DE1_SoC_QSYS_sysid_qsys.v 
+# -- Compiling module DE1_SoC_QSYS_sysid_qsys
+# 
+# Top level modules:
+# 	DE1_SoC_QSYS_sysid_qsys
+# End time: 20:51:34 on Jun 23,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# vlog -sv -work DE1_SoC_QSYS +incdir+C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/DE1_SoC_QSYS/synthesis/submodules {C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/DE1_SoC_QSYS/synthesis/submodules/DE1_SoC_QSYS_signal_selector.v}
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 20:51:34 on Jun 23,2025
+# vlog -reportprogress 300 -sv -work DE1_SoC_QSYS "+incdir+C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/DE1_SoC_QSYS/synthesis/submodules" C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/DE1_SoC_QSYS/synthesis/submodules/DE1_SoC_QSYS_signal_selector.v 
+# -- Compiling module DE1_SoC_QSYS_signal_selector
+# 
+# Top level modules:
+# 	DE1_SoC_QSYS_signal_selector
+# End time: 20:51:34 on Jun 23,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# vlog -sv -work DE1_SoC_QSYS +incdir+C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/DE1_SoC_QSYS/synthesis/submodules {C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/DE1_SoC_QSYS/synthesis/submodules/DE1_SoC_QSYS_sdram.v}
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 20:51:34 on Jun 23,2025
+# vlog -reportprogress 300 -sv -work DE1_SoC_QSYS "+incdir+C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/DE1_SoC_QSYS/synthesis/submodules" C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/DE1_SoC_QSYS/synthesis/submodules/DE1_SoC_QSYS_sdram.v 
+# -- Compiling module DE1_SoC_QSYS_sdram_input_efifo_module
+# -- Compiling module DE1_SoC_QSYS_sdram
+# 
+# Top level modules:
+# 	DE1_SoC_QSYS_sdram
+# End time: 20:51:34 on Jun 23,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# vlog -sv -work DE1_SoC_QSYS +incdir+C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/DE1_SoC_QSYS/synthesis/submodules {C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/DE1_SoC_QSYS/synthesis/submodules/DE1_SoC_QSYS_pll.v}
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 20:51:34 on Jun 23,2025
+# vlog -reportprogress 300 -sv -work DE1_SoC_QSYS "+incdir+C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/DE1_SoC_QSYS/synthesis/submodules" C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/DE1_SoC_QSYS/synthesis/submodules/DE1_SoC_QSYS_pll.v 
+# -- Compiling module DE1_SoC_QSYS_pll
+# 
+# Top level modules:
+# 	DE1_SoC_QSYS_pll
+# End time: 20:51:34 on Jun 23,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# vlog -sv -work DE1_SoC_QSYS +incdir+C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/DE1_SoC_QSYS/synthesis/submodules {C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/DE1_SoC_QSYS/synthesis/submodules/DE1_SoC_QSYS_mouse_pos.v}
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 20:51:34 on Jun 23,2025
+# vlog -reportprogress 300 -sv -work DE1_SoC_QSYS "+incdir+C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/DE1_SoC_QSYS/synthesis/submodules" C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/DE1_SoC_QSYS/synthesis/submodules/DE1_SoC_QSYS_mouse_pos.v 
+# -- Compiling module DE1_SoC_QSYS_mouse_pos
+# 
+# Top level modules:
+# 	DE1_SoC_QSYS_mouse_pos
+# End time: 20:51:34 on Jun 23,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# vlog -sv -work DE1_SoC_QSYS +incdir+C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/DE1_SoC_QSYS/synthesis/submodules {C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/DE1_SoC_QSYS/synthesis/submodules/DE1_SoC_QSYS_modulation_selector.v}
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 20:51:34 on Jun 23,2025
+# vlog -reportprogress 300 -sv -work DE1_SoC_QSYS "+incdir+C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/DE1_SoC_QSYS/synthesis/submodules" C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/DE1_SoC_QSYS/synthesis/submodules/DE1_SoC_QSYS_modulation_selector.v 
+# -- Compiling module DE1_SoC_QSYS_modulation_selector
+# 
+# Top level modules:
+# 	DE1_SoC_QSYS_modulation_selector
+# End time: 20:51:34 on Jun 23,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# vlog -sv -work DE1_SoC_QSYS +incdir+C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/DE1_SoC_QSYS/synthesis/submodules {C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/DE1_SoC_QSYS/synthesis/submodules/DE1_SoC_QSYS_lfsr_val.v}
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 20:51:34 on Jun 23,2025
+# vlog -reportprogress 300 -sv -work DE1_SoC_QSYS "+incdir+C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/DE1_SoC_QSYS/synthesis/submodules" C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/DE1_SoC_QSYS/synthesis/submodules/DE1_SoC_QSYS_lfsr_val.v 
+# -- Compiling module DE1_SoC_QSYS_lfsr_val
+# 
+# Top level modules:
+# 	DE1_SoC_QSYS_lfsr_val
+# End time: 20:51:34 on Jun 23,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# vlog -sv -work DE1_SoC_QSYS +incdir+C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/DE1_SoC_QSYS/synthesis/submodules {C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/DE1_SoC_QSYS/synthesis/submodules/DE1_SoC_QSYS_lfsr_clk_interrupt_gen.v}
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 20:51:34 on Jun 23,2025
+# vlog -reportprogress 300 -sv -work DE1_SoC_QSYS "+incdir+C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/DE1_SoC_QSYS/synthesis/submodules" C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/DE1_SoC_QSYS/synthesis/submodules/DE1_SoC_QSYS_lfsr_clk_interrupt_gen.v 
+# -- Compiling module DE1_SoC_QSYS_lfsr_clk_interrupt_gen
+# 
+# Top level modules:
+# 	DE1_SoC_QSYS_lfsr_clk_interrupt_gen
+# End time: 20:51:34 on Jun 23,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# vlog -sv -work DE1_SoC_QSYS +incdir+C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/DE1_SoC_QSYS/synthesis/submodules {C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/DE1_SoC_QSYS/synthesis/submodules/DE1_SoC_QSYS_keyboard_keys.v}
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 20:51:34 on Jun 23,2025
+# vlog -reportprogress 300 -sv -work DE1_SoC_QSYS "+incdir+C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/DE1_SoC_QSYS/synthesis/submodules" C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/DE1_SoC_QSYS/synthesis/submodules/DE1_SoC_QSYS_keyboard_keys.v 
+# -- Compiling module DE1_SoC_QSYS_keyboard_keys
+# 
+# Top level modules:
+# 	DE1_SoC_QSYS_keyboard_keys
+# End time: 20:51:34 on Jun 23,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# vlog -sv -work DE1_SoC_QSYS +incdir+C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/DE1_SoC_QSYS/synthesis/submodules {C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/DE1_SoC_QSYS/synthesis/submodules/DE1_SoC_QSYS_key.v}
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 20:51:34 on Jun 23,2025
+# vlog -reportprogress 300 -sv -work DE1_SoC_QSYS "+incdir+C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/DE1_SoC_QSYS/synthesis/submodules" C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/DE1_SoC_QSYS/synthesis/submodules/DE1_SoC_QSYS_key.v 
+# -- Compiling module DE1_SoC_QSYS_key
+# 
+# Top level modules:
+# 	DE1_SoC_QSYS_key
+# End time: 20:51:34 on Jun 23,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# vlog -sv -work DE1_SoC_QSYS +incdir+C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/DE1_SoC_QSYS/synthesis/submodules {C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/DE1_SoC_QSYS/synthesis/submodules/DE1_SoC_QSYS_jtag_uart.v}
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 20:51:34 on Jun 23,2025
+# vlog -reportprogress 300 -sv -work DE1_SoC_QSYS "+incdir+C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/DE1_SoC_QSYS/synthesis/submodules" C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/DE1_SoC_QSYS/synthesis/submodules/DE1_SoC_QSYS_jtag_uart.v 
+# -- Compiling module DE1_SoC_QSYS_jtag_uart_sim_scfifo_w
+# -- Compiling module DE1_SoC_QSYS_jtag_uart_scfifo_w
+# -- Compiling module DE1_SoC_QSYS_jtag_uart_sim_scfifo_r
+# -- Compiling module DE1_SoC_QSYS_jtag_uart_scfifo_r
+# -- Compiling module DE1_SoC_QSYS_jtag_uart
+# 
+# Top level modules:
+# 	DE1_SoC_QSYS_jtag_uart
+# End time: 20:51:34 on Jun 23,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# vlog -sv -work DE1_SoC_QSYS +incdir+C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/DE1_SoC_QSYS/synthesis/submodules {C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/DE1_SoC_QSYS/synthesis/submodules/DE1_SoC_QSYS_dds_increment.v}
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 20:51:34 on Jun 23,2025
+# vlog -reportprogress 300 -sv -work DE1_SoC_QSYS "+incdir+C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/DE1_SoC_QSYS/synthesis/submodules" C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/DE1_SoC_QSYS/synthesis/submodules/DE1_SoC_QSYS_dds_increment.v 
+# -- Compiling module DE1_SoC_QSYS_dds_increment
+# 
+# Top level modules:
+# 	DE1_SoC_QSYS_dds_increment
+# End time: 20:51:34 on Jun 23,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# vlog -sv -work DE1_SoC_QSYS +incdir+C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/DE1_SoC_QSYS/synthesis/submodules {C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/DE1_SoC_QSYS/synthesis/submodules/DE1_SoC_QSYS_audio_sel.v}
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 20:51:34 on Jun 23,2025
+# vlog -reportprogress 300 -sv -work DE1_SoC_QSYS "+incdir+C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/DE1_SoC_QSYS/synthesis/submodules" C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/DE1_SoC_QSYS/synthesis/submodules/DE1_SoC_QSYS_audio_sel.v 
+# -- Compiling module DE1_SoC_QSYS_audio_sel
+# 
+# Top level modules:
+# 	DE1_SoC_QSYS_audio_sel
+# End time: 20:51:34 on Jun 23,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# vlog -sv -work DE1_SoC_QSYS +incdir+C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/DE1_SoC_QSYS/synthesis/submodules {C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/DE1_SoC_QSYS/synthesis/submodules/DE1_SoC_QSYS_audio.v}
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 20:51:34 on Jun 23,2025
+# vlog -reportprogress 300 -sv -work DE1_SoC_QSYS "+incdir+C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/DE1_SoC_QSYS/synthesis/submodules" C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/DE1_SoC_QSYS/synthesis/submodules/DE1_SoC_QSYS_audio.v 
+# -- Compiling module DE1_SoC_QSYS_audio
+# 
+# Top level modules:
+# 	DE1_SoC_QSYS_audio
+# End time: 20:51:34 on Jun 23,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# vlog -sv -work DE1_SoC_QSYS +incdir+C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/DE1_SoC_QSYS/synthesis/submodules {C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/DE1_SoC_QSYS/synthesis/submodules/DE1_SoC_QSYS_audio_fifo_used.v}
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 20:51:34 on Jun 23,2025
+# vlog -reportprogress 300 -sv -work DE1_SoC_QSYS "+incdir+C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/DE1_SoC_QSYS/synthesis/submodules" C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/DE1_SoC_QSYS/synthesis/submodules/DE1_SoC_QSYS_audio_fifo_used.v 
+# -- Compiling module DE1_SoC_QSYS_audio_fifo_used
+# 
+# Top level modules:
+# 	DE1_SoC_QSYS_audio_fifo_used
+# End time: 20:51:34 on Jun 23,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# vlog -sv -work DE1_SoC_QSYS +incdir+C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/DE1_SoC_QSYS/synthesis/submodules {C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/DE1_SoC_QSYS/synthesis/submodules/DE1_SoC_QSYS_audio_OUT_PAUSE.v}
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 20:51:34 on Jun 23,2025
+# vlog -reportprogress 300 -sv -work DE1_SoC_QSYS "+incdir+C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/DE1_SoC_QSYS/synthesis/submodules" C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/DE1_SoC_QSYS/synthesis/submodules/DE1_SoC_QSYS_audio_OUT_PAUSE.v 
+# -- Compiling module DE1_SoC_QSYS_audio_OUT_PAUSE
+# 
+# Top level modules:
+# 	DE1_SoC_QSYS_audio_OUT_PAUSE
+# End time: 20:51:34 on Jun 23,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# vlog -sv -work DE1_SoC_QSYS +incdir+C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/DE1_SoC_QSYS/synthesis/submodules {C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/DE1_SoC_QSYS/synthesis/submodules/DE1_SoC_QSYS_audio_EMPTY.v}
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 20:51:34 on Jun 23,2025
+# vlog -reportprogress 300 -sv -work DE1_SoC_QSYS "+incdir+C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/DE1_SoC_QSYS/synthesis/submodules" C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/DE1_SoC_QSYS/synthesis/submodules/DE1_SoC_QSYS_audio_EMPTY.v 
+# -- Compiling module DE1_SoC_QSYS_audio_EMPTY
+# 
+# Top level modules:
+# 	DE1_SoC_QSYS_audio_EMPTY
+# End time: 20:51:34 on Jun 23,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# vlog -sv -work DE1_SoC_QSYS +incdir+C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/DE1_SoC_QSYS/synthesis/submodules {C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/DE1_SoC_QSYS/synthesis/submodules/DE1_SoC_QSYS_audio_DATA_FREGEN.v}
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 20:51:34 on Jun 23,2025
+# vlog -reportprogress 300 -sv -work DE1_SoC_QSYS "+incdir+C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/DE1_SoC_QSYS/synthesis/submodules" C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/DE1_SoC_QSYS/synthesis/submodules/DE1_SoC_QSYS_audio_DATA_FREGEN.v 
+# -- Compiling module DE1_SoC_QSYS_audio_DATA_FREGEN
+# 
+# Top level modules:
+# 	DE1_SoC_QSYS_audio_DATA_FREGEN
+# End time: 20:51:35 on Jun 23,2025, Elapsed time: 0:00:01
+# Errors: 0, Warnings: 0
+# vlog -sv -work work +incdir+C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl {C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/dds_and_nios_lab.v}
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 20:51:35 on Jun 23,2025
+# vlog -reportprogress 300 -sv -work work "+incdir+C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl" C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/dds_and_nios_lab.v 
+# -- Compiling module dds_and_nios_lab
+# ** Error: C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/dds_and_nios_lab.v(33): (vlog-2892) Net type of 'DRAM_ADDR' must be explicitly declared.
+# ** Error: C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/dds_and_nios_lab.v(34): (vlog-2892) Net type of 'DRAM_BA' must be explicitly declared.
+# ** Error: C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/dds_and_nios_lab.v(39): (vlog-2892) Net type of 'DRAM_DQ' must be explicitly declared.
+# ** Error: C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/dds_and_nios_lab.v(53): (vlog-2892) Net type of 'GPIO_0' must be explicitly declared.
+# ** Error: C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/dds_and_nios_lab.v(54): (vlog-2892) Net type of 'GPIO_1' must be explicitly declared.
+# ** Error: C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/dds_and_nios_lab.v(58): (vlog-2892) Net type of 'HEX0' must be explicitly declared.
+# ** Error: C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/dds_and_nios_lab.v(61): (vlog-2892) Net type of 'HEX1' must be explicitly declared.
+# ** Error: C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/dds_and_nios_lab.v(64): (vlog-2892) Net type of 'HEX2' must be explicitly declared.
+# ** Error: C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/dds_and_nios_lab.v(67): (vlog-2892) Net type of 'HEX3' must be explicitly declared.
+# ** Error: C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/dds_and_nios_lab.v(70): (vlog-2892) Net type of 'HEX4' must be explicitly declared.
+# ** Error: C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/dds_and_nios_lab.v(73): (vlog-2892) Net type of 'HEX5' must be explicitly declared.
+# ** Error: C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/dds_and_nios_lab.v(136): (vlog-2892) Net type of 'KEY' must be explicitly declared.
+# ** Error: C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/dds_and_nios_lab.v(139): (vlog-2892) Net type of 'LEDR' must be explicitly declared.
+# ** Error: C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/dds_and_nios_lab.v(148): (vlog-2892) Net type of 'SW' must be explicitly declared.
+# ** Error: C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/dds_and_nios_lab.v(152): (vlog-2892) Net type of 'TD_DATA' must be explicitly declared.
+# ** Error: C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/dds_and_nios_lab.v(158): (vlog-2892) Net type of 'VGA_B' must be explicitly declared.
+# ** Error: C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/dds_and_nios_lab.v(161): (vlog-2892) Net type of 'VGA_G' must be explicitly declared.
+# ** Error: C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/dds_and_nios_lab.v(163): (vlog-2892) Net type of 'VGA_R' must be explicitly declared.
+# ** Error: C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/dds_and_nios_lab.v(651): (vlog-2892) Net type of 'DATA_AUDIO' must be explicitly declared.
+# ** Error: C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/dds_and_nios_lab.v(652): (vlog-2892) Net type of 'WRREQ' must be explicitly declared.
+# ** Error: C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/dds_and_nios_lab.v(653): (vlog-2892) Net type of 'WRCLK' must be explicitly declared.
+# ** Error: C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/dds_and_nios_lab.v(654): (vlog-2892) Net type of 'STOP' must be explicitly declared.
+# ** Error: C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/dds_and_nios_lab.v(655): (vlog-2892) Net type of 'PAUSE' must be explicitly declared.
+# ** Error: C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/dds_and_nios_lab.v(656): (vlog-2892) Net type of 'DATA_DIV_FREG' must be explicitly declared.
+# ** Error: C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/dds_and_nios_lab.v(669): (vlog-2892) Net type of 'CounterX' must be explicitly declared.
+# ** Error: C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/dds_and_nios_lab.v(670): (vlog-2892) Net type of 'CounterY' must be explicitly declared.
+# ** Error: C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/dds_and_nios_lab.v(677): (vlog-2892) Net type of 'DATA_AUDIO' must be explicitly declared.
+# ** Error: C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/dds_and_nios_lab.v(678): (vlog-2892) Net type of 'WRREQ' must be explicitly declared.
+# ** Error: C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/dds_and_nios_lab.v(679): (vlog-2892) Net type of 'WRCLK' must be explicitly declared.
+# ** Error: C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/dds_and_nios_lab.v(680): (vlog-2892) Net type of 'STOP' must be explicitly declared.
+# ** Error: C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/dds_and_nios_lab.v(681): (vlog-2892) Net type of 'PAUSE' must be explicitly declared.
+# ** Error: C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/dds_and_nios_lab.v(682): (vlog-2892) Net type of 'DATA_DIV_FREG' must be explicitly declared.
+# ** Error: C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/dds_and_nios_lab.v(695): (vlog-2892) Net type of 'CounterX' must be explicitly declared.
+# ** Error: C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/dds_and_nios_lab.v(696): (vlog-2892) Net type of 'CounterY' must be explicitly declared.
+# ** Error: C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/dds_and_nios_lab.v(7): (vlog-2892) Net type of 'ADC_CONVST' must be explicitly declared.
+# ** Error: C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/dds_and_nios_lab.v(8): (vlog-2892) Net type of 'ADC_DIN' must be explicitly declared.
+# ** Error: C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/dds_and_nios_lab.v(9): (vlog-2892) Net type of 'ADC_DOUT' must be explicitly declared.
+# ** Error: C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/dds_and_nios_lab.v(10): (vlog-2892) Net type of 'ADC_SCLK' must be explicitly declared.
+# ** Error: C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/dds_and_nios_lab.v(13): (vlog-2892) Net type of 'AUD_ADCDAT' must be explicitly declared.
+# ** Error: C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/dds_and_nios_lab.v(14): (vlog-2892) Net type of 'AUD_ADCLRCK' must be explicitly declared.
+# ** Error: C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/dds_and_nios_lab.v(15): (vlog-2892) Net type of 'AUD_BCLK' must be explicitly declared.
+# ** Error: C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/dds_and_nios_lab.v(16): (vlog-2892) Net type of 'AUD_DACDAT' must be explicitly declared.
+# ** Error: C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/dds_and_nios_lab.v(17): (vlog-2892) Net type of 'AUD_DACLRCK' must be explicitly declared.
+# ** Error: C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/dds_and_nios_lab.v(18): (vlog-2892) Net type of 'AUD_XCK' must be explicitly declared.
+# ** Error: C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/dds_and_nios_lab.v(21): (vlog-2892) Net type of 'CLOCK2_50' must be explicitly declared.
+# ** Error: C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/dds_and_nios_lab.v(24): (vlog-2892) Net type of 'CLOCK3_50' must be explicitly declared.
+# ** Error: C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/dds_and_nios_lab.v(27): (vlog-2892) Net type of 'CLOCK4_50' must be explicitly declared.
+# ** Error: C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/dds_and_nios_lab.v(30): (vlog-2892) Net type of 'CLOCK_50' must be explicitly declared.
+# ** Error: C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/dds_and_nios_lab.v(35): (vlog-2892) Net type of 'DRAM_CAS_N' must be explicitly declared.
+# ** Error: C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/dds_and_nios_lab.v(36): (vlog-2892) Net type of 'DRAM_CKE' must be explicitly declared.
+# ** Error: C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/dds_and_nios_lab.v(37): (vlog-2892) Net type of 'DRAM_CLK' must be explicitly declared.
+# ** Error: C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/dds_and_nios_lab.v(38): (vlog-2892) Net type of 'DRAM_CS_N' must be explicitly declared.
+# ** Error: C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/dds_and_nios_lab.v(40): (vlog-2892) Net type of 'DRAM_LDQM' must be explicitly declared.
+# ** Error: C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/dds_and_nios_lab.v(41): (vlog-2892) Net type of 'DRAM_RAS_N' must be explicitly declared.
+# ** Error: C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/dds_and_nios_lab.v(42): (vlog-2892) Net type of 'DRAM_UDQM' must be explicitly declared.
+# ** Error: C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/dds_and_nios_lab.v(43): (vlog-2892) Net type of 'DRAM_WE_N' must be explicitly declared.
+# ** Error: C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/dds_and_nios_lab.v(46): (vlog-2892) Net type of 'FAN_CTRL' must be explicitly declared.
+# ** Error: C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/dds_and_nios_lab.v(49): (vlog-2892) Net type of 'FPGA_I2C_SCLK' must be explicitly declared.
+# ** Error: C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/dds_and_nios_lab.v(50): (vlog-2892) Net type of 'FPGA_I2C_SDAT' must be explicitly declared.
+# ** Error: C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/dds_and_nios_lab.v(132): (vlog-2892) Net type of 'IRDA_RXD' must be explicitly declared.
+# ** Error: C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/dds_and_nios_lab.v(133): (vlog-2892) Net type of 'IRDA_TXD' must be explicitly declared.
+# ** Error: C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/dds_and_nios_lab.v(142): (vlog-2892) Net type of 'PS2_CLK' must be explicitly declared.
+# ** Error: C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/dds_and_nios_lab.v(143): (vlog-2892) Net type of 'PS2_CLK2' must be explicitly declared.
+# ** Error: C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/dds_and_nios_lab.v(144): (vlog-2892) Net type of 'PS2_DAT' must be explicitly declared.
+# ** Error: C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/dds_and_nios_lab.v(145): (vlog-2892) Net type of 'PS2_DAT2' must be explicitly declared.
+# ** Error: C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/dds_and_nios_lab.v(151): (vlog-2892) Net type of 'TD_CLK27' must be explicitly declared.
+# ** Error: C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/dds_and_nios_lab.v(153): (vlog-2892) Net type of 'TD_HS' must be explicitly declared.
+# ** Error: C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/dds_and_nios_lab.v(154): (vlog-2892) Net type of 'TD_RESET_N' must be explicitly declared.
+# ** Error: C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/dds_and_nios_lab.v(155): (vlog-2892) Net type of 'TD_VS' must be explicitly declared.
+# ** Error: C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/dds_and_nios_lab.v(159): (vlog-2892) Net type of 'VGA_BLANK_N' must be explicitly declared.
+# ** Error: C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/dds_and_nios_lab.v(160): (vlog-2892) Net type of 'VGA_CLK' must be explicitly declared.
+# ** Error: C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/dds_and_nios_lab.v(162): (vlog-2892) Net type of 'VGA_HS' must be explicitly declared.
+# ** Error: C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/dds_and_nios_lab.v(164): (vlog-2892) Net type of 'VGA_SYNC_N' must be explicitly declared.
+# ** Error: C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/dds_and_nios_lab.v(165): (vlog-2892) Net type of 'VGA_VS' must be explicitly declared.
+# ** Error: C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/dds_and_nios_lab.v(657): (vlog-2892) Net type of 'CLOCK_50' must be explicitly declared.
+# ** Error: C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/dds_and_nios_lab.v(658): (vlog-2892) Net type of 'FIFO_FULL' must be explicitly declared.
+# ** Error: C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/dds_and_nios_lab.v(659): (vlog-2892) Net type of 'EMPTY' must be explicitly declared.
+# ** Error: C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/dds_and_nios_lab.v(660): (vlog-2892) Net type of 'video_clk_40Mhz' must be explicitly declared.
+# ** Error: C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/dds_and_nios_lab.v(661): (vlog-2892) Net type of 'AUD_ADCDAT' must be explicitly declared.
+# ** Error: C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/dds_and_nios_lab.v(662): (vlog-2892) Net type of 'AUD_ADCLRCK' must be explicitly declared.
+# ** Error: C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/dds_and_nios_lab.v(663): (vlog-2892) Net type of 'AUD_BCLK' must be explicitly declared.
+# ** Error: C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/dds_and_nios_lab.v(664): (vlog-2892) Net type of 'AUD_DACDAT' must be explicitly declared.
+# ** Error: C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/dds_and_nios_lab.v(665): (vlog-2892) Net type of 'AUD_DACLRCK' must be explicitly declared.
+# ** Error: C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/dds_and_nios_lab.v(666): (vlog-2892) Net type of 'AUD_XCK' must be explicitly declared.
+# ** Error: C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/dds_and_nios_lab.v(667): (vlog-2892) Net type of 'FPGA_I2C_SCLK' must be explicitly declared.
+# ** Error: C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/dds_and_nios_lab.v(668): (vlog-2892) Net type of 'FPGA_I2C_SDAT' must be explicitly declared.
+# ** Error: C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/dds_and_nios_lab.v(683): (vlog-2892) Net type of 'CLOCK_50' must be explicitly declared.
+# ** Error: C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/dds_and_nios_lab.v(684): (vlog-2892) Net type of 'FIFO_FULL' must be explicitly declared.
+# ** Error: C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/dds_and_nios_lab.v(685): (vlog-2892) Net type of 'EMPTY' must be explicitly declared.
+# ** Error: C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/dds_and_nios_lab.v(686): (vlog-2892) Net type of 'video_clk_40Mhz' must be explicitly declared.
+# ** Error: C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/dds_and_nios_lab.v(687): (vlog-2892) Net type of 'AUD_ADCDAT' must be explicitly declared.
+# ** Error: C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/dds_and_nios_lab.v(688): (vlog-2892) Net type of 'AUD_ADCLRCK' must be explicitly declared.
+# ** Error: C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/dds_and_nios_lab.v(689): (vlog-2892) Net type of 'AUD_BCLK' must be explicitly declared.
+# ** Error: C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/dds_and_nios_lab.v(690): (vlog-2892) Net type of 'AUD_DACDAT' must be explicitly declared.
+# ** Error: C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/dds_and_nios_lab.v(691): (vlog-2892) Net type of 'AUD_DACLRCK' must be explicitly declared.
+# ** Error: C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/dds_and_nios_lab.v(692): (vlog-2892) Net type of 'AUD_XCK' must be explicitly declared.
+# ** Error: C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/dds_and_nios_lab.v(693): (vlog-2892) Net type of 'FPGA_I2C_SCLK' must be explicitly declared.
+# ** Error: C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/dds_and_nios_lab.v(694): (vlog-2892) Net type of 'FPGA_I2C_SDAT' must be explicitly declared.
+# End time: 20:51:35 on Jun 23,2025, Elapsed time: 0:00:00
+# Errors: 98, Warnings: 0
+# ** Error: C:/intelFPGA_lite/16.1/modelsim_ase/win32aloem/vlog failed.
+# Error in macro ./dds_and_nios_lab_run_msim_rtl_systemverilog.do line 63
+# C:/intelFPGA_lite/16.1/modelsim_ase/win32aloem/vlog failed.
+#     while executing
+# "vlog -sv -work work +incdir+C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl {C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/dds..."
+vlog -reportprogress 300 -work work C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/lfsr_5bit.sv
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 20:52:22 on Jun 23,2025
+# vlog -reportprogress 300 -work work C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/lfsr_5bit.sv 
+# -- Compiling module lfsr_5bit
+# 
+# Top level modules:
+# 	lfsr_5bit
+# End time: 20:52:22 on Jun 23,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+vlog -reportprogress 300 -work work C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/modulation_unit.sv
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 20:52:22 on Jun 23,2025
+# vlog -reportprogress 300 -work work C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/modulation_unit.sv 
+# -- Compiling module modulation_unit
+# 
+# Top level modules:
+# 	modulation_unit
+# End time: 20:52:22 on Jun 23,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+vlog -reportprogress 300 -work work C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/signal_unit.sv
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 20:52:22 on Jun 23,2025
+# vlog -reportprogress 300 -work work C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/signal_unit.sv 
+# -- Compiling module signal_unit
+# 
+# Top level modules:
+# 	signal_unit
+# End time: 20:52:23 on Jun 23,2025, Elapsed time: 0:00:01
+# Errors: 0, Warnings: 0
+vlog -reportprogress 300 -work work C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/tb_lfsr.sv
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 20:52:23 on Jun 23,2025
+# vlog -reportprogress 300 -work work C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/tb_lfsr.sv 
+# -- Compiling module tb_lfsr
+# 
+# Top level modules:
+# 	tb_lfsr
+# End time: 20:52:23 on Jun 23,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+vlog -reportprogress 300 -work work C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/tb_modulation.sv
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 20:52:23 on Jun 23,2025
+# vlog -reportprogress 300 -work work C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/tb_modulation.sv 
+# -- Compiling module tb_modulation
+# 
+# Top level modules:
+# 	tb_modulation
+# End time: 20:52:23 on Jun 23,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+vlog -reportprogress 300 -work work C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/tb_signal_unit.sv
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 20:52:23 on Jun 23,2025
+# vlog -reportprogress 300 -work work C:/Quartus_Projects/Labs/Lab5/Ryan_Jung_79324828_Lab_5/rtl/tb_signal_unit.sv 
+# -- Compiling module tb_signal_unit
+# 
+# Top level modules:
+# 	tb_signal_unit
+# End time: 20:52:23 on Jun 23,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+vsim -gui -l msim_transcript work.lfsr_5bit
+# vsim -gui -l msim_transcript work.lfsr_5bit 
+# Start time: 20:52:46 on Jun 23,2025
+# Loading sv_std.std
+# Loading work.lfsr_5bit
+add wave -position insertpoint sim:/lfsr_5bit/*
+run -all
+# End time: 20:53:30 on Jun 23,2025, Elapsed time: 0:00:44
+# Errors: 0, Warnings: 0

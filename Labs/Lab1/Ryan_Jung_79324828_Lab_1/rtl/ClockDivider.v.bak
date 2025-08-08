@@ -1,0 +1,16 @@
+module ClockDivider (
+    input [2:0] tone_select, // SW[3:1]
+    output logic [15:0] divider
+)
+    always_comb
+        case (tone_select)
+            3'd0: divider = 50E6/523;   // Do
+            3'd1: divider = 50E6/587;   // Re
+            3'd2: divider = 50E6/659;   // Mi
+            3'd3: divider = 50E6/698;   // Fa
+            3'd4: divider = 50E6/783;   // Sol
+            3'd5: divider = 50E6/880;   // La
+            3'd6: divider = 50E6/987;   // Si
+            3'd7: divider = 50E6/1046;  // Do
+        endcase
+endmodule
